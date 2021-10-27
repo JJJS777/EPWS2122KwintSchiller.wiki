@@ -24,6 +24,12 @@
 + andere Artotheken
 + Kunstszene?
 
+### Fragen
+Erfordernis: eine Stakeholder hat doch mehrer Nutzungskontext. Muss dann immer jeder Nutzungskontext durchgearbeitet werden?
+
+Objektbereich: System oder dessen Merkmale: denn Merkmale klar benennen, z.B. Kunden Frontend, Mitarbeiter Frontend, Datenbank etc. oder ist das schon zu technisch?
+
+bei der SA schon das zu entwickelnde System ( bereits eingegrenzt ) betrachten oder den gesamten Kontext? Beispiel: Publikum, Interessent, Förderer spielt für das System erstmal eine untergeordnete Rolle aber für den gesamten Artothek kontext interessant.
 
 ### Tabelle
 <table>
