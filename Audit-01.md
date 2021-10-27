@@ -169,7 +169,9 @@
 </table>
 
 
-## Domänenmodell
+## Domänenmodell Version 2.0
+
+![domänenmodell_v2.0](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Dom%C3%A4nenmodell.drawio.png "Domänenmodell")
 
 
 
