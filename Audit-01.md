@@ -1,19 +1,176 @@
-#Artefakte / Methoden
+# Artefakte / Methoden
 
-
-
-
-
-
-## Projektphase 1
-
-### Projektplan
-
+## Projektplan
 ### Audit 1
 - [[Artefakte]]
 ### Audit 2
 ### Audit 3
 ### Audit 4
+
+## Stakeholder Analyse
+
+### Stakeholder Sammeln
++ Mitarbeiter*innen der Artothek
++ Künstler*innen
++ Versicherer
++ Interessenten
++ Öffentlichkeit / Bevölkerung
++ Mitglied/Kunde
++ Träger
++ Verein
++ Museum 
++ Förderer
+​​+ Publikum Ausstellung (Ausstellung in einem/er Museum, Galerie ect., zu dem die Artothek gehört )
++ Passive Betrachter, sekundäre Nutzer ( z.B. wenn ein Bild in einem Foyer/Warteraum hängt )
++ andere Artotheken
++ Kunstszene?
+
+
+### Tabelle
+<table>
+  <tr>
+   <td>
+    <strong>Bezeichnung</strong>
+   </td>
+   <td>
+    <strong>Bezug zum System</strong>
+   </td>
+   <td>
+    <strong>Objektbereich</strong>
+   </td>
+   <td colspan="2" >
+    <strong>Erfordernis/Erwartung</strong>
+   </td>
+  </tr>
+  <tr>
+   <td align="center" colspan="5" >
+    <strong>Artothek</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <strong>Artothek Köln, </strong>
+<strong>andere Artotheken</strong>
+   </td>
+   <td>
+    Anspruch, Interesse,
+    Anteil
+   </td>
+   <td>
+    System
+   </td>
+   <td colspan="2" >
+    Das System muss die Nutzbarkeit und Zugänglichkeit für eine in Bezug auf ihre Fähigkeiten möglichst weit gefasste Gruppe von Menschen gewährleisten / Beitrag zu dem kulturellen Bildungsauftrag zu leisten.
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <strong>Artothekenverband</strong>
+   </td>
+   <td>
+    Interesse, Anspruch
+   </td>
+   <td>
+    System,
+    Ausleihe
+   </td>
+   <td colspan="2" >
+    Das System muss Kunstverleih in Deutschland als wertvolles Bildungs- und Kulturangebot bekannt zu machen / Beitrag zu dem kulturellen Bildungsauftrag zu leisten.
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <strong>MitarbeiterInnen Artothek</strong>
+   </td>
+   <td>
+    Anteil, Interesse, Anspruch
+   </td>
+   <td>
+    System
+   </td>
+   <td colspan="2" >
+    Das System muss den Arbeitsablauf leichter zu machen / Reduzierung des Arbeitsaufwandes.
+   </td>
+  </tr>
+  <tr>
+   <td align="center" colspan="5" >
+    <strong>Einzelne Personen/Personengruppen</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Bevölkerung, Interessent (Teilmenge von Bevölkerung)
+   </td>
+   <td>
+    Anrecht, Anspruch, Interesse
+   </td>
+   <td>
+    System, Verleih
+   </td>
+   <td colspan="2" >
+    Das System muss das Angebot der Artothek in Bezug auf die individuellen Fähigkeiten der einzelnen Bevölkerungs-(Gruppen, usw?) zugänglich machen/ Ein System, mit dem der Verleihvorgang effektiv abläuft. 
+   </td>
+  </tr>
+  <tr>
+   <td>Künstler*innen
+   </td>
+   <td>
+    Anrecht, Anspruch, Anteil, Interesse
+   </td>
+   <td>
+    System 
+   </td>
+   <td colspan="2" >
+    Das System muss die Werke der Künstler korrekt präsentieren/ Mit hoher Effizienz Kunst der Artothek zur Verfügung stellen
+   </td>
+  </tr>
+  <tr>
+   <td>Mitglied/Kunde
+   </td>
+   <td>
+    Anrecht, Anspruch, Anteil, Interesse
+   </td>
+   <td>
+    System
+   </td>
+   <td colspan="2" >
+    Das System muss einen unkomplizierten und effizienten Verleihvorgang ermöglichen/ die Gebrauchstauglichkeit bei der Nutzung soll möglichst hoch sein
+   </td>
+  </tr>
+  <tr>
+   <td align="center" colspan="5" >
+    <strong>Organisationen</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Versicherer
+   </td>
+   <td>
+    Anrecht, Interesse, Anteil
+   </td>
+   <td colspan="2" >
+    System
+   </td>
+   <td>
+    Das System muss nie Nutzer*in hinreichend über den Umgang mit Bildern der Artothek aufklären (was darf man nicht usw. ) / Die Aufklärung über die Nutzung der Bilder möglichst umfangreich und früh stattfindet
+   </td>
+  </tr>
+  <tr>
+   <td>Träger
+   </td>
+   <td>
+    Anrecht, Anspruch, Interesse
+   </td>
+   <td colspan="2" >
+    System
+   </td>
+   <td>
+    Das System muss die Nutzbarkeit und Zugänglichkeit für eine in Bezug auf ihre Fähigkeiten möglichst weit gefasste Gruppe von Menschen gewährleisten / Beitrag zu dem kulturellen Bildungsauftrag zu leisten. <em>(Bemerkung: unterschiedliche Träger ggf. Unterschiedliche Erfordernisse / Erwartungen)</em>
+   </td>
+  </tr>
+</table>
+
+
+## Domänenmodell
 
 
 
