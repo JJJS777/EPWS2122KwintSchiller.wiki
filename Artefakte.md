@@ -34,7 +34,7 @@
    </td>
   </tr>
   <tr>
-   <td colspan="5" >
+   <td align="center" colspan="5" >
     <strong>Artothek</strong>
    </td>
   </tr>
@@ -84,13 +84,12 @@
    </td>
   </tr>
   <tr>
-   <td colspan="5" >
+   <td align="center" colspan="5" >
     <strong>Einzelne Personen/Personengruppen</strong>
    </td>
   </tr>
   <tr>
-   <td>Bevölkerung,
-Interessent (Teilmenge von Bevölkerung)
+   <td>Bevölkerung, Interessent (Teilmenge von Bevölkerung)
    </td>
    <td>
     Anrecht, Anspruch, Interesse
@@ -129,7 +128,7 @@ Interessent (Teilmenge von Bevölkerung)
    </td>
   </tr>
   <tr>
-   <td colspan="5" >
+   <td align="center" colspan="5" >
     <strong>Organisationen</strong>
    </td>
   </tr>
