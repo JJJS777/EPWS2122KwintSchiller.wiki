@@ -1,4 +1,10 @@
-Willkommen im Wiki! Hier finden sich unsere Dokumentation und Arbeitsprozesse.
+#Artefakte / Methoden
+
+
+
+
+
+
 ## Projektphase 1
 
 ### Projektplan
