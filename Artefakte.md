@@ -41,12 +41,10 @@
   <tr>
    <td>
     <strong>Artothek Köln, </strong>
-<p>
 <strong>andere Artotheken</strong>
    </td>
    <td>
     Anspruch, Interesse,
-<p>
     Anteil
    </td>
    <td>
@@ -54,7 +52,6 @@
    </td>
    <td colspan="2" >
     Das System muss die Nutzbarkeit und Zugänglichkeit für eine in Bezug auf ihre Fähigkeiten möglichst weit gefasste Gruppe von Menschen gewährleisten / Beitrag zu dem kulturellen Bildungsauftrag zu leisten.
-<p>
    </td>
   </tr>
   <tr>
@@ -66,7 +63,6 @@
    </td>
    <td>
     System,
-<p>
     Ausleihe
    </td>
    <td colspan="2" >
@@ -94,23 +90,13 @@
   </tr>
   <tr>
    <td>Bevölkerung,
-<p>
 Interessent (Teilmenge von Bevölkerung)
    </td>
    <td>
-    Anrecht, 
-<p>
-
-    Anspruch, 
-<p>
-
-    Interesse
+    Anrecht, Anspruch, Interesse
    </td>
    <td>
-    System
-<p>
-
-    Verleih
+    System, Verleih
    </td>
    <td colspan="2" >
     Das System muss das Angebot der Artothek in Bezug auf die individuellen Fähigkeiten der einzelnen Bevölkerungs-(Gruppen, usw?) zugänglich machen/ Ein System, mit dem der Verleihvorgang effektiv abläuft. 
@@ -120,16 +106,7 @@ Interessent (Teilmenge von Bevölkerung)
    <td>Künstler*innen
    </td>
    <td>
-    Anrecht,
-<p>
-
-    Anspruch,
-<p>
-
-    Anteil,
-<p>
-
-    Interesse
+    Anrecht, Anspruch, Anteil, Interesse
    </td>
    <td>
     System 
@@ -142,16 +119,7 @@ Interessent (Teilmenge von Bevölkerung)
    <td>Mitglied/Kunde
    </td>
    <td>
-    Anrecht,
-<p>
-
-    Anspruch,
-<p>
-
-    Anteil,
-<p>
-
-    Interesse
+    Anrecht, Anspruch, Anteil, Interesse
    </td>
    <td>
     System
@@ -169,13 +137,7 @@ Interessent (Teilmenge von Bevölkerung)
    <td>Versicherer
    </td>
    <td>
-    Anrecht, 
-<p>
-
-    Interesse, 
-<p>
-
-    Anteil
+    Anrecht, Interesse, Anteil
    </td>
    <td colspan="2" >
     System
@@ -188,10 +150,7 @@ Interessent (Teilmenge von Bevölkerung)
    <td>Träger
    </td>
    <td>
-    Anrecht, 
-<p>
-
-    Anspruch, Interesse
+    Anrecht, Anspruch, Interesse
    </td>
    <td colspan="2" >
     System
