@@ -1,6 +1,4 @@
-# ...
-
-## Fragestellung
+# Fragestellung zum Audit 01
 + Problemstellung und Herleitung der Zielsetzung
 + Zielsetzungen sowie Begründung des Vorgehens zur Erreichung dieser 
 + Erläuterung der Abwägung der gewählten Methoden im Vorgehen
