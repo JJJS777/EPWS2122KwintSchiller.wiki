@@ -10,7 +10,7 @@
 # 1. Artefakte / Methoden
 
 ## 1.1 Projektplan
-![projektplan_05112021](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek "Projektplan")
+![projektplan_05112021](https://github.com/JJJS777/EPWS2122KwintSchiller/Artefakte/Projektplan_Artothek.pdf "Projektplan")
 
 ## 1.2 Domänenmodell Version 2.0
 
