@@ -9,17 +9,17 @@
 + Deliverables für den 2. Audit (Projektplan)
 
 
-# Artefakte / Methoden
+# 1. Artefakte / Methoden
 
-## Projektplan
+## 1.1 Projektplan
 ![projektplan_05112021](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek "Projektplan")
 
-## Domänenmodell Version 2.0
+## 1.2 Domänenmodell Version 2.0
 
 ![domänenmodell_v2.0](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Dom%C3%A4nenmodell.drawio.png "Domänenmodell")
 
 
-## Stakeholder Analyse
+## 1.3 Stakeholder Analyse
 
 ### Stakeholder Sammeln
 + Mitarbeiter*innen der Artothek
@@ -185,7 +185,7 @@
   </tr>
 </table>
 
-## Zielhierarchie
+## 1.4 Zielhierarchie
 
 ### Strategische Ziele
 + Zugang zur Kunst für ein breites Publikum zu gewährleisten / ermöglichen (muss)
