@@ -12,10 +12,8 @@
 # Artefakte / Methoden
 
 ## Projektplan
-### Audit 1
-### Audit 2
-### Audit 3
-### Audit 4
+
+
 
 ## Stakeholder Analyse
 
