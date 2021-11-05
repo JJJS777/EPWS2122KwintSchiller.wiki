@@ -12,7 +12,11 @@
 # Artefakte / Methoden
 
 ## Projektplan
+![projektplan_05112021](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek "Projektplan")
 
+## Domänenmodell Version 2.0
+
+![domänenmodell_v2.0](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Dom%C3%A4nenmodell.drawio.png "Domänenmodell")
 
 
 ## Stakeholder Analyse
@@ -181,10 +185,27 @@
   </tr>
 </table>
 
+## Zielhierarchie
 
-## Domänenmodell Version 2.0
+### Strategische Ziele
++ Zugang zur Kunst für ein breites Publikum zu gewährleisten / ermöglichen (muss)
++ Unterstützung und Förderung regionaler und überregionaler Künstler (muss)
++ Menschen mit Behinderung einen einfachen Zugang zur Kunst Werkauswahl der Artothek(en) ermöglichen (muss)
++ Kultur und Bildungsangebot einem möglichst breit gefasstem Publikum näher zu bringen (soll)
++ einen Austausch zwischen Kunstinteressierten (Kommunikationsort) zu realisieren (kann)
++ Vernetzung der Artotheken  (Mitglieder des Artothekenverbandes) (kann)
 
-![domänenmodell_v2.0](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Dom%C3%A4nenmodell.drawio.png "Domänenmodell")
+### Taktische Ziele
++ Verbesserung der Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices (Kundensicht) (muss)
++ Reduzieren des Aufwandes und der Barrieren bei Reservierung und Ausleih eines Werkes der Artothek Köln (muss)
++ Verbesserung der Nutzbarkeit und Bedienbarkeit des Arthothek-(Ausleih)-Services (Artothek aus Mitarbeitersicht) (kann)
++ Urheberrechtsproblem beseitigen, sodass alle Werke mit einem Bild präsentiert werden (kann)
 
-
-
+### Operative Ziele
++ Entwickeln einer qualitativ hochwertigen Benutzungsschnittstelle durch iteratives gestalten auf Basis von Ergebnissen der gewählten Evaluationsmethoden
++ Verstehen und Festlegen der Nutzungskontexte (in Artothek, Ausleiher...)
++ Identifikation von Use Cases
++ Problemidentifikation bei den Verleih- und Ausleihvorgängen
++ Durchführung der Kontextbezogenen Interviews 
++ Festlegen funktionaler, non-funktionaler und organisationaler Nutzungsanforderungen
++ Designkonzept und Prototyping, Durchführung der Tests
