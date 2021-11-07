@@ -63,8 +63,7 @@
   </tr>
   <tr>
    <td>
-    <strong>Artothek Köln, </strong>
-<strong>andere Artotheken</strong>
+    Artothek Köln, andere Artotheken
    </td>
    <td>
     Anspruch, Interesse,
@@ -79,7 +78,7 @@
   </tr>
   <tr>
    <td>
-    <strong>Artothekenverband</strong>
+    Artothekenverband
    </td>
    <td>
     Interesse, Anspruch
@@ -94,7 +93,7 @@
   </tr>
   <tr>
    <td>
-    <strong>MitarbeiterInnen Artothek</strong>
+    MitarbeiterInnen Artothek
    </td>
    <td>
     Anteil, Interesse, Anspruch
