@@ -154,8 +154,6 @@ Experimentelle API : https://developer.mozilla.org/en-US/docs/Web/API/SpeechReco
 ## 1.3. Statistische Daten der aktiven Nutzer der Arthotek (2019)
 
 Insgesamt: 
-		
-### Tabelle
 
 <table>
   <tr>
@@ -244,7 +242,11 @@ Insgesamt:
 Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die Hälfte der Nutzer (49%) sind im  Alter 50 -80 Jahre. Anhand dessen kann man zum Schluss kommen, dass das Angebot der Artothek aus irgendeinem Grund nicht sehr attraktiv für jungere Generationen ist.
 
  
- 
+ ## 1.4. Architektur des Systems
+
+ ## 1.5. weitere Diagramme
+
+
  
  
  
