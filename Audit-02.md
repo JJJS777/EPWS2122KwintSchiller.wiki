@@ -11,16 +11,10 @@ Deliverables für den 3. Audit (Projektplan)
 
 # 1. Artefakte / Methoden
 
-## 1.1. Statistische Daten der Nutzer der Arthotek (2019)
+## 1.1. Statistische Daten der aktiven Nutzer der Arthotek (2019)
 
-Insgesamt: 	326	100
+Insgesamt: 
 		
-14- 19 Jahre	57	17,48%
-20- 35 Jahre	46	14,11%
-36-44 jahre	39	11,96%
-45-49 jahre	26	7,97%
-50-60 jahre	84	25,70%
-61-81 jahre	74	22,69%
 
 
 ### Tabelle
@@ -46,4 +40,66 @@ Insgesamt: 	326	100
    17,48%
    </td>
   </tr>
+ <tr>
+   <td>
+20- 35 Jahre   </td>
+   <td>
+   46
+   </td>
+   <td>
+14,11%
+   </td>
+  </tr>
+ <tr>
+   <td>
+36-44 jahre		
+  </td>
+   <td>
+   39
+   </td>
+   <td>
+11,96%   </td>
+  </tr>
+ <tr>
+   <td>
+45-49 jahre		
+  </td>
+   <td>
+26   </td>
+   <td>
+7,97%
+   </td>
+  </tr>
+<tr>
+   <td>
+50-60 jahre	
+  </td>
+   <td>
+84   </td>
+   <td>
+25,70%
+   </td>
+  </tr>
+<tr>
+   <td>
+61-81 jahre
+  </td>
+   <td>
+74   </td>
+   <td>
+	22,69%
+   </td>
+  </tr>
+ <tr>
+   <td>
+    <strong>Insgesamt</strong>
+   </td>
+   <td>
+    <strong>326</strong>
+   </td>
+   <td>
+    <strong>100%</strong>
+   </td>
+  </tr>
+
 
