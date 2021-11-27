@@ -36,7 +36,7 @@ Anforderungen
 
 ## 1.2. Risiken und PoCs
 
-**Risiken in der Projektdurchführung**
+### **Risiken in der Projektdurchführung**
 
 _keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
 
@@ -62,13 +62,13 @@ Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße vo
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
 
-**Risiken aus der Domäne**
+### **Risiken aus der Domäne**
 
 _Scheiterung bei der Kommunikation/Unterstützung mit der Artothek_
 
 Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigsten Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt,  ist sehr wertvoll,  und kann aus einer anderen Quelle schwer zu bekommen sein.  Scheiterung der Kommunikation oder fehlende Unterstützung der Artothek gehört natürlich auch zu den Risiken bei der Projektdurchführung. 
 
-**Architekturellen Risiken**
+### **Architekturellen Risiken**
 
 _Kommunikation mit Datenbank_
 
@@ -80,7 +80,7 @@ Fail Kriterium: Es besteht keine Verbindung zur Systemdatenbank.
  
 Fallback Kriterium: Der Benutzer wird über das Problem informiert.
 
-**Technischen Risiken**
+### **Technischen Risiken**
 
 
 _Nutzung einer mobilen Anwendung unterwegs_
