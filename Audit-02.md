@@ -131,7 +131,7 @@ Anforderungen
 
 ## 1.3. Risiken und PoCs
 
-** + Risiken in der Projektdurchführung**
+**Risiken in der Projektdurchführung**
 
 _keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
 
@@ -157,7 +157,7 @@ Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße vo
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
 
-** + Risiken aus der Domäne**
+**Risiken aus der Domäne**
 
 _Scheiterung bei der Kommunikation/Unterstützung mit der Artothek_
 
