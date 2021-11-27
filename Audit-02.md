@@ -15,9 +15,8 @@ Deliverables für den 3. Audit (Projektplan)
 
 Insgesamt: 
 		
-
-
 ### Tabelle
+
 <table>
   <tr>
    <td>
@@ -162,6 +161,89 @@ Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorg
 _Scheiterung bei der Kommunikation/Unterstützung mit der Artothek_
 
 Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigsten Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt,  ist sehr wertvoll,  und kann aus einer anderen Quelle schwer zu bekommen sein.  Scheiterung der Kommunikation oder fehlende Unterstützung der Artothek gehört natürlich auch zu den Risiken bei der Projektdurchführung. 
+
+**Architekturellen Risiken**
+
+# Kommunikation mit Datenbank
+
+Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank ständig erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass ständige Ausfälle der Datenbank zum kompletten Verzicht der Systemnutzung führt.
+
+Exit Kriterium: Die Datenbank reagiert ständig auf Abfragen der Nutzer und liefert die gewünschten Ergebnisse.
+
+Fail Kriterium: Es besteht keine Verbindung zur Systemdatenbank.
+ 
+Fallback Kriterium: Der Benutzer wird über das Problem informiert.
+
+**Technischen Risiken**
+
+
+# Nutzung einer mobilen Anwendung unterwegs
+
+Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der  Datenvolumen ergriffen werden. 
+Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
+
+Fallback Kriterium: Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
+Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild  zur Verfügung stellt.
+
+
+# Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs
+
+Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, nichtsdestotrotz ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
+
+Exit Kriterium: Eine Internetverbindung besteht.
+Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
+Fallback Kriterium: Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
+
+# Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
+
+Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
+
+Exit Kriterium: Ein Nutzer reserviert ein Werk
+Fail Kriterium: Mehrere Nutzer versuchen gleiches Werk zu reservieren
+Fallback Kriterium:  Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
+
+Potenzielle Risiken bei der realisierung der Sprachsteuerung:
+
+#  Kommunikation mit  Sprachsteuerungdienst
+
+Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
+
+Exit Kriterium: die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
+
+Fail Kriterium: es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
+
+Fallback Kriterium: Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
+
+#   Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten
+
+Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
+Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
+*Die Information über Limitierung der Android Geräten ist nicht verfügbar.
+
+Exit Kriterium: Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
+
+Fail Kriterium: Die Anzahl möglicher Anfragen wird überschritten.
+ 
+Fallback Kriterium: Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
+
+# Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
+
+Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
+
+Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine größere Datenmenge, die an den Web Service übertragen werden müssen als Folge.  Es wird keinen Text, sondern eine Aufzeichnung gesendet, die dann mithilfe des externen Dienstes in textuelle Form weiterverarbeitet wird.  
+
+Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
+
+Zu den anderen Risiken in dieser Kategorie gehören:
+
+- der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
+- Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
+				
+	
+
+
+Experimentelle API : https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+
 
 
 
