@@ -37,23 +37,13 @@ Insgesamt: 	326	100
    </td>
   </tr>
   <tr>
-   <td align="center" colspan="5" >
-    <strong>Artothek</strong>
-   </td>
-  </tr>
-  <tr>
    <td>
-    Artothek Köln, andere Artotheken
+14- 19 Jahre   </td>
+   <td>
+   57
    </td>
    <td>
-    Anspruch, Interesse,
-    Anteil
-   </td>
-   <td>
-    System
-   </td>
-   <td colspan="2" >
-    Das System muss die Nutzbarkeit und Zugänglichkeit für eine in Bezug auf ihre Fähigkeiten möglichst weit gefasste Gruppe von Menschen gewährleisten / Beitrag zu dem kulturellen Bildungsauftrag zu leisten.
+   17,48%
    </td>
   </tr>
 
