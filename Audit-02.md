@@ -102,4 +102,4 @@ Insgesamt:
    </td>
   </tr>
 
-
+Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die Hälfte der Nutzer 
