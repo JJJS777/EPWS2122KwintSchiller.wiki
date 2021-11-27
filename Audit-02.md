@@ -83,7 +83,7 @@ Fallback Kriterium: Der Benutzer wird über das Problem informiert.
 **Technischen Risiken**
 
 
-# Nutzung einer mobilen Anwendung unterwegs
+_Nutzung einer mobilen Anwendung unterwegs_
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der  Datenvolumen ergriffen werden. 
 Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
@@ -92,7 +92,7 @@ Fallback Kriterium: Falls es zu dem Fall kommt, dass der Nutzer unterwegs das Sy
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild  zur Verfügung stellt.
 
 
-# Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs
+_Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
 
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, nichtsdestotrotz ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
@@ -100,7 +100,7 @@ Exit Kriterium: Eine Internetverbindung besteht.
 Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
 Fallback Kriterium: Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
 
-# Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
+_Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
@@ -110,7 +110,7 @@ Fallback Kriterium:  Eine parallele Transaktionsverarbeitung verhindert ein glei
 
 Potenzielle Risiken bei der realisierung der Sprachsteuerung:
 
-#  Kommunikation mit  Sprachsteuerungdienst
+_Kommunikation mit Sprachsteuerungdienst_
 
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
@@ -120,7 +120,7 @@ Fail Kriterium: es ist durchaus möglich, dass der Nutzer einen unbekannten Befe
 
 Fallback Kriterium: Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
-#   Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten
+_ Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
@@ -132,7 +132,7 @@ Fail Kriterium: Die Anzahl möglicher Anfragen wird überschritten.
  
 Fallback Kriterium: Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
-# Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
+_ Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
