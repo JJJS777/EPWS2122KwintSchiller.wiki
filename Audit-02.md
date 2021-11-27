@@ -22,3 +22,38 @@ Insgesamt: 	326	100
 50-60 jahre	84	25,70%
 61-81 jahre	74	22,69%
 
+
+### Tabelle
+<table>
+  <tr>
+   <td>
+    <strong>Bezeichnung</strong>
+   </td>
+   <td>
+    <strong>Anzahl</strong>
+   </td>
+   <td>
+    <strong>Anzahl in %</strong>
+   </td>
+  </tr>
+  <tr>
+   <td align="center" colspan="5" >
+    <strong>Artothek</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    Artothek Köln, andere Artotheken
+   </td>
+   <td>
+    Anspruch, Interesse,
+    Anteil
+   </td>
+   <td>
+    System
+   </td>
+   <td colspan="2" >
+    Das System muss die Nutzbarkeit und Zugänglichkeit für eine in Bezug auf ihre Fähigkeiten möglichst weit gefasste Gruppe von Menschen gewährleisten / Beitrag zu dem kulturellen Bildungsauftrag zu leisten.
+   </td>
+  </tr>
+
