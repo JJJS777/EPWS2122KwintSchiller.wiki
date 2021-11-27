@@ -1,10 +1,4 @@
 # Fragestellung zum Audit 02
-+ Problemstellung und Herleitung der Zielsetzung
-+ Zielsetzungen sowie Begründung des Vorgehens zur Erreichung dieser 
-+ Erläuterung der Abwägung der gewählten Methoden im Vorgehen
-+ ggf. erste Modellierungen und Modellierungsbegründungen
-+ Beispiele für Artefakte: Domänenmodell, Zielhierarchie, Projektplan, Alleinstellungsmerkmale, erste Risiken, Spezifikation des ersten technischen/architekturellen Proof-of-Concepts (PoC), ...
-+ Deliverables für den 2. Audit (Projektplan)
 
 + Weiterentwickelte Projektrisiken, Typen von Projektrisiken können beispielsweise sein:
 + Architekturell
@@ -18,4 +12,13 @@ Deliverables für den 3. Audit (Projektplan)
 # 1. Artefakte / Methoden
 
 ## 1.1. Statistische Daten der Nutzer der Arthotek (2019)
+
+Insgesamt: 	326	100
+		
+14- 19 Jahre	57	17,48%
+20- 35 Jahre	46	14,11%
+36-44 jahre	39	11,96%
+45-49 jahre	26	7,97%
+50-60 jahre	84	25,70%
+61-81 jahre	74	22,69%
 
