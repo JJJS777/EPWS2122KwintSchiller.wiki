@@ -70,7 +70,7 @@ Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommu
 
 **Architekturellen Risiken**
 
-# Kommunikation mit Datenbank
+_Kommunikation mit Datenbank_
 
 Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank ständig erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass ständige Ausfälle der Datenbank zum kompletten Verzicht der Systemnutzung führt.
 
@@ -120,7 +120,7 @@ Fail Kriterium: es ist durchaus möglich, dass der Nutzer einen unbekannten Befe
 
 Fallback Kriterium: Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
-_ Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
+_Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
@@ -132,7 +132,7 @@ Fail Kriterium: Die Anzahl möglicher Anfragen wird überschritten.
  
 Fallback Kriterium: Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
-_ Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
+_Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
