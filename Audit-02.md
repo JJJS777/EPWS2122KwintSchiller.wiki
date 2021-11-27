@@ -114,8 +114,7 @@ Erfordernisse
 + „Der Nutzer muss die Möglichkeit haben die Website und Online-Katalog zu nutzen, um einen Vorauswahl zur nächsten Ausleihe treffen zu können“ 				
 + „Der Online-Katalog muss regelmäßig (alle 5-10 Minuten) aktualisiert werden, um immer einen aktuellen Ausleihstatus des Werkes abrufen zu können“ 
  
- 
-				
+ 			
 Anforderungen	
 		
 + “Der Nutzer muss am System eine Möglichkeit haben, nach Anfangsbuchstaben eines Künstlers suchen zu können”
@@ -132,7 +131,7 @@ Anforderungen
 
 ## 1.3. Risiken und PoCs
 
-+ Risiken in der Projektdurchführung
+**+ Risiken in der Projektdurchführung**
 
 _keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
 
@@ -157,6 +156,13 @@ _das Ausfallen einer der Teammitglieder_
 Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr Große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
+
+**+Risiken aus der Domäne**
+
+_Scheiterung bei der Kommunikation/Unterstützung mit der Artothek_
+
+Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigsten Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt,  ist sehr wertvoll,  und kann aus einer anderen Quelle schwer zu bekommen sein.  Scheiterung der Kommunikation oder fehlende Unterstützung der Artothek gehört natürlich auch zu den Risiken bei der Projektdurchführung. 
+
 
 
  
