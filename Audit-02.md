@@ -102,4 +102,4 @@ Insgesamt:
    </td>
   </tr>
 
-Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die Hälfte der Nutzer 
+Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die Hälfte der Nutzer (49%) sind im  Alter 50 -80 Jahre. Anhand dessen kann man zum Schluss kommen, dass das Angebot der Artothek aus irgendeinem Grund nicht sehr attraktiv für jungere Generationen ist.
