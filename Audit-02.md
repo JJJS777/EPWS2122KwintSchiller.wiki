@@ -103,8 +103,8 @@ _3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
-**Exit Kriterium:** Ein Nutzer reserviert ein Werk
-**Fail Kriterium:** Mehrere Nutzer versuchen gleiches Werk zu reservieren
+**Exit Kriterium:** Ein Nutzer reserviert ein Werk.
+**Fail Kriterium:** Mehrere Nutzer versuchen gleiches Werk zu reservieren.
 **Fallback Kriterium:** Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
 
 Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
