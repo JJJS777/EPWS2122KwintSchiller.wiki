@@ -43,7 +43,7 @@ Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Te
 
 #### 2.1.2. Erstellung eines Affinity Diagrams
 
-Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen (insbesondere Stakeholders) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
+Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Spezialisten (insbesondere Stakeholder) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
 “Dies ist Ihre schnellste und beste Methode, um alle Probleme Ihrer Benutzerpopulation anzuzeigen. Das Systemdesign muss einen ganzen Markt oder eine ganze Benutzergruppe ansprechen.”
 
