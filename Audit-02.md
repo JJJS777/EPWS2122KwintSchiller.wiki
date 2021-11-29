@@ -64,7 +64,7 @@ Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommu
 
 ### **2.3. Architekturellen Risiken**
 
-_Kommunikation mit Datenbank_
+#### 2.3.1. Kommunikation mit Datenbank
 
 Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
