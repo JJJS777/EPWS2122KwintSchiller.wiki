@@ -38,100 +38,99 @@ Anforderungen
 
 ### **Risiken in der Projektdurchführung**
 
-_1. keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
+_Keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
 
-Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Interviews und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, paper Prototypes und Mockup Design und deren Tests. 
+Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Contextual Inquiries und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, Paper-Prototypes und Mockup Design und deren Tests. 
 
-Da das gewählte Vorgehensmodell und die benutzen Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD  geplant. 
+Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD geplant. 
 
-_2. Erstellung eines Affinity Diagrams_
+_Erstellung eines Affinity Diagrams_
 
-Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen(insbesondere Stakeholder) erforderlich. Außerdem müssen,  bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
+Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen (insbesondere Stakeholders) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
+“Dies ist Ihre schnellste und beste Methode, um alle Probleme Ihrer Benutzerpopulation anzuzeigen. Das Systemdesign muss einen ganzen Markt oder eine ganze Benutzergruppe ansprechen.”
 
-_3. keine Erfahrung mit Implementierung der interaktiven Systeme  für Menschen mit Behinderung_
+_keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
 
-Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der kölner Artothek ermöglicht. 
+Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
  
-_4. das Ausfallen einer der Teammitglieder_
+_das Ausfallen einer der Teammitglieder_
 
-Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr Große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
+Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
 
 ### **Risiken aus der Domäne**
 
-_1. Scheiterung bei der Kommunikation/Unterstützung mit der Artothek_
-
-Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigsten Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt,  ist sehr wertvoll,  und kann aus einer anderen Quelle schwer zu bekommen sein.  Scheiterung der Kommunikation oder fehlende Unterstützung der Artothek gehört natürlich auch zu den Risiken bei der Projektdurchführung. 
+Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigen Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt, sind sehr wertvoll. Andere Quellen können diesen Informationsgewinn nur hinreichend ersetzen. Ein nicht zu unterschätzendes Risiko ist daher das Scheitert der Kooperation und kommunikation mit der Artothek 
 
 ### **Architekturellen Risiken**
 
-_1. Kommunikation mit Datenbank_
+_Kommunikation mit Datenbank_
 
 Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank ständig erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass ständige Ausfälle der Datenbank zum kompletten Verzicht der Systemnutzung führt.
 
-**Exit Kriterium:** Die Datenbank reagiert ständig auf Abfragen der Nutzer und liefert die gewünschten Ergebnisse.
+Exit Kriterium: Die Datenbank reagiert ständig auf Abfragen der Nutzer und liefert die gewünschten Ergebnisse.
 
-**Fail Kriterium:** Es besteht keine Verbindung zur Systemdatenbank.
+Fail Kriterium: Es besteht keine Verbindung zur Systemdatenbank.
  
-**Fallback Kriterium:** Der Benutzer wird über das Problem informiert.
+Fallback Kriterium: Der Benutzer wird über das Problem informiert.
 
 ### **Technischen Risiken**
 
 
-_1. Nutzung einer mobilen Anwendung unterwegs_
+_Nutzung einer mobilen Anwendung unterwegs_
 
-Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
-*Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
+Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der  Datenvolumen ergriffen werden. 
+Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
 
-**Fallback Kriterium:** Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
-Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
+Fallback Kriterium: Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
+Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild  zur Verfügung stellt.
 
 
-_2. Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
+_Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
 
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, nichtsdestotrotz ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
-**Exit Kriterium:** Eine Internetverbindung besteht.
-**Fail Kriterium:** Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
-**Fallback Kriterium:** Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
+Exit Kriterium: Eine Internetverbindung besteht.
+Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
+Fallback Kriterium: Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
 
-_3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
+_Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
-**Exit Kriterium:** Ein Nutzer reserviert ein Werk.
-**Fail Kriterium:** Mehrere Nutzer versuchen gleiches Werk zu reservieren.
-**Fallback Kriterium:** Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
+Exit Kriterium: Ein Nutzer reserviert ein Werk
+Fail Kriterium: Mehrere Nutzer versuchen gleiches Werk zu reservieren
+Fallback Kriterium:  Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
 
-Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
+Potenzielle Risiken bei der realisierung der Sprachsteuerung:
 
-_4. Kommunikation mit Sprachsteuerungdienst_
+_Kommunikation mit Sprachsteuerungdienst_
 
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
-**Exit Kriterium:** die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
+Exit Kriterium: die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
 
-**Fail Kriterium:** es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
+Fail Kriterium: es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
 
-**Fallback Kriterium:** Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
+Fallback Kriterium: Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
-_5. Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
+_Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
 *Die Information über Limitierung der Android Geräten ist nicht verfügbar.
 
-**Exit Kriterium:** Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
+Exit Kriterium: Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
 
-**Fail Kriterium:** Die Anzahl möglicher Anfragen wird überschritten.
+Fail Kriterium: Die Anzahl möglicher Anfragen wird überschritten.
  
-**Fallback Kriterium:** Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
+Fallback Kriterium: Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
-_6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
+_Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
@@ -142,9 +141,13 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 Zu den anderen Risiken in dieser Kategorie gehören:
 
 - der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
-- Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 		
+- Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
+				
+	
+
 
 Experimentelle API : https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+
 
 ## 1.3. Statistische Daten der aktiven Nutzer der Arthotek (2019)
 
