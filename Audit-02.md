@@ -68,11 +68,11 @@ _Kommunikation mit Datenbank_
 
 Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
-Exit Kriterium: Mit Hilfe einer Micro-Services Architektur und Redundanter Datenbanken-Instanzen Ausfälle und Überlastung minimieren
+**Exit Kriterium:** Mit Hilfe einer Micro-Services Architektur und Redundanter Datenbanken-Instanzen Ausfälle und Überlastung minimieren
 
-Fail Kriterium: Es besteht keine Verbindung zur DB-Instanz, der Connection Pool ist Überlastet oder die DB-Instanz ist Down
+**Fail Kriterium:** Es besteht keine Verbindung zur DB-Instanz, der Connection Pool ist Überlastet oder die DB-Instanz ist Down
  
-Fallback Kriterium: Der Benutzer wird über das Problem informiert und bekommt ein Fallback-Image angezeigt
+**Fallback Kriterium:** Der Benutzer wird über das Problem informiert und bekommt ein Fallback-Image angezeigt
 
 ### **2.4. Technischen Risiken**
 
@@ -82,7 +82,7 @@ _Nutzung einer mobilen Anwendung unterwegs_
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
 
-Fallback Kriterium: Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
+**Fallback Kriterium:** Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
@@ -91,11 +91,11 @@ _Internetausfall_
 
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
-Exit Kriterium: Eine Internetverbindung besteht, das System Cacht die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus 
+**Exit Kriterium:** Eine Internetverbindung besteht, das System Cacht die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus 
 
-Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht, der Zugriff auf die DB-Instanz funktioniert nicht nur Lokal gespeicherte Daten können ausgespielt werden.
+**Fail Kriterium:** Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht, der Zugriff auf die DB-Instanz funktioniert nicht nur Lokal gespeicherte Daten können ausgespielt werden.
 
-Fallback Kriterium: Das System setzt den Nutzer in Kenntnis über die fehlenden Internetverbindung. 
+**Fallback Kriterium:** Das System setzt den Nutzer in Kenntnis über die fehlenden Internetverbindung. 
 Das System informiert den Nutzer (einmalig) welche Funktionalität in diesem Fall noch zur verfügung steht. 
 Das System spielt die Clientseitig gecachten Daten entsprechend der Anfragen aus.
 
@@ -104,9 +104,9 @@ _Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
-Exit Kriterium: Ein Nutzer reserviert ein Werk
-Fail Kriterium: Mehrere Nutzer versuchen gleiches Werk zu reservieren
-Fallback Kriterium:  Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
+**Exit Kriterium:** Ein Nutzer reserviert ein Werk
+**Fail Kriterium:** Mehrere Nutzer versuchen gleiches Werk zu reservieren
+**Fallback Kriterium:**  Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
 
 Potenzielle Risiken bei der realisierung der Sprachsteuerung:
 
@@ -114,11 +114,11 @@ _Kommunikation mit Sprachsteuerungdienst_
 
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
-Exit Kriterium: die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
+**Exit Kriterium**: die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
 
-Fail Kriterium: es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
+**Fail Kriterium:** es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
 
-Fallback Kriterium: Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
+**Fallback Kriterium:** Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
 _Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
 
@@ -126,11 +126,11 @@ Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen.
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
 *Die Information über Limitierung der Android Geräten ist nicht verfügbar.
 
-Exit Kriterium: Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
+**Exit Kriterium:** Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
 
-Fail Kriterium: Die Anzahl möglicher Anfragen wird überschritten.
+**Fail Kriterium:** Die Anzahl möglicher Anfragen wird überschritten.
  
-Fallback Kriterium: Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
+**Fallback Kriterium:** Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
 _Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
 
