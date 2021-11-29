@@ -43,10 +43,11 @@ Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Te
 
 #### 2.1.2. Erstellung eines Affinity Diagrams
 
-Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Spezialisten (insbesondere Stakeholder) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
+Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen (insbesondere Stakeholders) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
+“Dies ist Ihre schnellste und beste Methode, um alle Probleme Ihrer Benutzerpopulation anzuzeigen. Das Systemdesign muss einen ganzen Markt oder eine ganze Benutzergruppe ansprechen.”
 
-#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung
+#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
 
 Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
@@ -76,7 +77,6 @@ Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank
 
 ### **2.4. Technischen Risiken**
 
-
 #### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
@@ -87,8 +87,6 @@ Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, nie
 
 
 #### 2.4.2. Internetausfall
-
-
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
 **Exit Kriterium:** Eine Internetverbindung besteht, das System Cacht die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus 
@@ -106,15 +104,13 @@ Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen.
 
 **Exit Kriterium:** Ein Nutzer reserviert ein Werk
 **Fail Kriterium:** Mehrere Nutzer versuchen gleiches Werk zu reservieren
-**Fallback Kriterium:**  Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
+**Fallback Kriterium:** Eine parallele Transaktionsverarbeitung verhindert ein gleichzeitiger Zugriff auf ein Datenbankobjekt. 
 
-Potenzielle Risiken bei der realisierung der Sprachsteuerung:
-
+#### Potenzielle Risiken bei der realisierung der Sprachsteuerung:
 #### 2.4.4. Kommunikation mit Sprachsteuerungdienst
-
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
-**Exit Kriterium**: die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
+**Exit Kriterium:** die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst und führt zu der Ausführung einer gewünschten Funktion im System.
 
 **Fail Kriterium:** es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
 
@@ -140,7 +136,7 @@ Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine g
 
 Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
 
-Zu den anderen Risiken in dieser Kategorie gehören:
+#### 2.4.7. Zu den anderen Risiken in dieser Kategorie gehören:
 
 - der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
 - Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
