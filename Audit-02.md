@@ -250,6 +250,12 @@ Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die
  # 3. Aktivitätsdiagramm
 ![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
+# 4. Affinity Diagramm
+
+## Affinity Notes
+
+## Affinity Diagramm V01
+
 
  
  
