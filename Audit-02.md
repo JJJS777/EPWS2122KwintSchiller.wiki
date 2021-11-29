@@ -70,13 +70,13 @@ Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommu
 
 _Kommunikation mit Datenbank_
 
-Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank ständig erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass ständige Ausfälle der Datenbank zum kompletten Verzicht der Systemnutzung führt.
+Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
-Exit Kriterium: Die Datenbank reagiert ständig auf Abfragen der Nutzer und liefert die gewünschten Ergebnisse.
+Exit Kriterium: Mit Hilfe einer Micro-Services Architektur und Redundanter Datenbanken-Instanzen Ausfälle und Überlastung minimieren
 
-Fail Kriterium: Es besteht keine Verbindung zur Systemdatenbank.
+Fail Kriterium: Es besteht keine Verbindung zur DB-Instanz, der Connection Pool ist Überlastet oder die DB-Instanz ist Down
  
-Fallback Kriterium: Der Benutzer wird über das Problem informiert.
+Fallback Kriterium: Der Benutzer wird über das Problem informiert und bekommt ein Fallback-Image angezeigt
 
 ### **Technischen Risiken**
 
