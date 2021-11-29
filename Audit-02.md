@@ -83,20 +83,24 @@ Fallback Kriterium: Der Benutzer wird über das Problem informiert und bekommt e
 
 _Nutzung einer mobilen Anwendung unterwegs_
 
-Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der  Datenvolumen ergriffen werden. 
+Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
 
 Fallback Kriterium: Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
-Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild  zur Verfügung stellt.
+Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
-_Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
+_Internetausfall_
+Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
-Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, nichtsdestotrotz ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
+Exit Kriterium: Eine Internetverbindung besteht, das System Cacht die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus 
 
-Exit Kriterium: Eine Internetverbindung besteht.
-Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
-Fallback Kriterium: Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
+Fail Kriterium: Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht, der Zugriff auf die DB-Instanz funktioniert nicht nur Lokal gespeicherte Daten können ausgespielt werden.
+
+Fallback Kriterium: Das System setzt den Nutzer in Kenntnis über die fehlenden Internetverbindung. 
+Das System informiert den Nutzer (einmalig) welche Funktionalität in diesem Fall noch zur verfügung steht. 
+Das System spielt die Clientseitig gecachten Daten entsprechend der Anfragen aus.
+
 
 _Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
