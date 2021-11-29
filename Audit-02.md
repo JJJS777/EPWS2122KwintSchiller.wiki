@@ -250,13 +250,13 @@ Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die
  # 3. Aktivitätsdiagramm
 ![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
-# 4. Affinity Diagramm
+# 4. Affinity Diagramm erarbeiten
 
-## Affinity Notes
+## 4.1. Affinity Notes
 Die Affinity Notes ergaben sich aus der Interpretation und Analyse der Contextual Inquiries.
 ![Affinity_Notes](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity%20Notes.jpg "Affinity Notes")
 
-## Affinity Diagramm V01
+## 4.2. Affinity Diagramm V01
 Auf Basis der Affinity Notes wurde ein Affinity Diagramm erarbeitet. Hier liegt das AD in Version 1 vor und ist zZ noch unvollständig.
 ![Affinity_Diagramm_V01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity%20Diagramm%20Artothek.jpg "Affinity Diagramm V01")
 
