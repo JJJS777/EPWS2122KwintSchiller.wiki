@@ -38,24 +38,24 @@ Anforderungen
 
 ### **Risiken in der Projektdurchführung**
 
-_1.keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
+_1. keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
 
 Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Interviews und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, paper Prototypes und Mockup Design und deren Tests. 
 
 Da das gewählte Vorgehensmodell und die benutzen Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD  geplant. 
 
-_2.Erstellung eines Affinity Diagrams_
+_2. Erstellung eines Affinity Diagrams_
 
 Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen(insbesondere Stakeholder) erforderlich. Außerdem müssen,  bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
 
-_3.keine Erfahrung mit Implementierung der interaktiven Systeme  für Menschen mit Behinderung_
+_3. keine Erfahrung mit Implementierung der interaktiven Systeme  für Menschen mit Behinderung_
 
 Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
  
-_4.das Ausfallen einer der Teammitglieder_
+_4. das Ausfallen einer der Teammitglieder_
 
 Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr Große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
 
@@ -69,7 +69,7 @@ Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommu
 
 ### **Architekturellen Risiken**
 
-_1.Kommunikation mit Datenbank_
+_1. Kommunikation mit Datenbank_
 
 Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank ständig erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass ständige Ausfälle der Datenbank zum kompletten Verzicht der Systemnutzung führt.
 
@@ -82,7 +82,7 @@ Ein erfolgreiches Bedienen des Systems ist nur dann möglich, wenn die Datenbank
 ### **Technischen Risiken**
 
 
-_1.Nutzung einer mobilen Anwendung unterwegs_
+_1. Nutzung einer mobilen Anwendung unterwegs_
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 *Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
@@ -91,7 +91,7 @@ Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und de
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) auf dem Server gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
-_2.Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
+_2. Internetausfall bei der Nutzung einer mobilen Anwendung unterwegs_
 
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, nichtsdestotrotz ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
@@ -99,7 +99,7 @@ Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems voraus
 **Fail Kriterium:** Es besteht keine Internetverbindung, Spracherkennung funktioniert nicht.
 **Fallback Kriterium:** Die letzten Anfragen werden gecacht und der Benutzer werden informiert, dass es keine Internetverbindung aufgebaut werden( Initial viel cachen sehr viel Entwicklungsaufwand). Es gibt einige fertige Lösungen, die das Cachen schon zu verfügung stellen.
 
-_3.Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
+_3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
@@ -109,7 +109,7 @@ Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen.
 
 Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
 
-_4.Kommunikation mit Sprachsteuerungdienst_
+_4. Kommunikation mit Sprachsteuerungdienst_
 
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
@@ -119,7 +119,7 @@ Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten
 
 **Fallback Kriterium:** Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
-_5.Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
+_5. Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
@@ -131,7 +131,7 @@ Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Qu
  
 **Fallback Kriterium:** Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
-_6.Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
+_6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
