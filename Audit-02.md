@@ -117,7 +117,7 @@ Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten
 #### 2.4.5. Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
-Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
+Bei IoS Geräten werden nicht mehr als [Tausend Anfragen pro Stunde erlaubt][3].
 *Die Information über Limitierung der Android Geräten ist nicht verfügbar.
 
 **Exit Kriterium:** Benutzer sendet nicht mehr als 1000 sprachlichen Anfragen pro Stunde  an das System.
@@ -139,10 +139,7 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 - der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
 - Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
 				
-	
-
-
-Experimentelle API : https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
++ [Experimentelle API][2]
 
 
 ## 3. Statistische Daten der aktiven Nutzer der Arthotek (2019)
@@ -255,5 +252,8 @@ Auf Basis der Affinity Notes wurde ein Affinity Diagramm erarbeitet. Hier liegt 
  
  
  
- [1]:https://www.elsevier.com/books/rapid-contextual-design/holtzblatt/978-0-12-354051-5
+[1]:https://www.elsevier.com/books/rapid-contextual-design/holtzblatt/978-0-12-354051-5
+[2]:https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+[3]:https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662
+
 
