@@ -8,19 +8,16 @@
 + Begründung der Auswahl der PoCs, dazu, wie gut sie die Projektrisiken abdecken und auch Feedback zu Code, Feedback zu Spezifikation der PoCs
 Deliverables für den 3. Audit (Projektplan)
 
-# 1. Artefakte / Methoden
-
-## 1.1. Erste Erfordernisse / Anforderungen
+# 1. Erste Erfordernisse / Anforderungen
  
-Erfordernisse
- 
+## 1.1. Erfordernisse
 		 	 	 		
 + „Der Nutzer muss einfache Bediengungen für eine Kunstausleihe haben, um ein gewünschtes Werk unkompliziert ausleihen zu können“ 			
 + „Der Nutzer muss die Möglichkeit haben die Website und Online-Katalog zu nutzen, um einen Vorauswahl zur nächsten Ausleihe treffen zu können“ 				
 + „Der Online-Katalog muss regelmäßig (alle 5-10 Minuten) aktualisiert werden, um immer einen aktuellen Ausleihstatus des Werkes abrufen zu können“ 
  
  			
-Anforderungen	
+## 1.2. Anforderungen	
 		
 + “Der Nutzer muss am System eine Möglichkeit haben, nach Anfangsbuchstaben eines Künstlers suchen zu können”
 + “Der Nutzer muss am System eine Möglichkeit haben, eine Suche fehlerfrei durchführen zu können”
@@ -34,17 +31,17 @@ Anforderungen
 
 
 
-## 1.2. Risiken und PoCs
+## 2. Risiken und PoCs
 
-### **Risiken in der Projektdurchführung**
+### **2.1. Risiken in der Projektdurchführung**
 
-_Keine Erfahrung mit dem Vorgehen Rapid Contextual Design_
+#### 2.1.1. Keine Erfahrung mit dem Vorgehen Rapid Contextual Design
 
 Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Contextual Inquiries und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, Paper-Prototypes und Mockup Design und deren Tests. 
 
 Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD geplant. 
 
-_Erstellung eines Affinity Diagrams_
+#### 2.1.2. Erstellung eines Affinity Diagrams
 
 Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen (insbesondere Stakeholders) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
@@ -62,11 +59,11 @@ Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße vo
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
 
-### **Risiken aus der Domäne**
+### **2.2. Risiken aus der Domäne**
 
 Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigen Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt, sind sehr wertvoll. Andere Quellen können diesen Informationsgewinn nur hinreichend ersetzen. Ein nicht zu unterschätzendes Risiko ist daher das Scheitert der Kooperation und kommunikation mit der Artothek 
 
-### **Architekturellen Risiken**
+### **2.3. Architekturellen Risiken**
 
 _Kommunikation mit Datenbank_
 
@@ -78,7 +75,7 @@ Fail Kriterium: Es besteht keine Verbindung zur DB-Instanz, der Connection Pool 
  
 Fallback Kriterium: Der Benutzer wird über das Problem informiert und bekommt ein Fallback-Image angezeigt
 
-### **Technischen Risiken**
+### **2.4. Technischen Risiken**
 
 
 _Nutzung einer mobilen Anwendung unterwegs_
@@ -153,7 +150,7 @@ Zu den anderen Risiken in dieser Kategorie gehören:
 Experimentelle API : https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
 
 
-## 1.3. Statistische Daten der aktiven Nutzer der Arthotek (2019)
+## 3. Statistische Daten der aktiven Nutzer der Arthotek (2019)
 
 Insgesamt: 
 
@@ -244,19 +241,19 @@ Insgesamt:
 Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die Hälfte der Nutzer (49%) sind im  Alter 50 -80 Jahre. Anhand dessen kann man zum Schluss kommen, dass das Angebot der Artothek aus irgendeinem Grund nicht sehr attraktiv für jungere Generationen ist.
 
  
- # 2. Architektur des Systems
+ # 4. Architektur des Systems
 ![architekturdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Architecture%20Diagram.drawio.png "Architekturdiagramm V01")
 
- # 3. Aktivitätsdiagramm
+ # 5. Aktivitätsdiagramm
 ![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
-# 4. Affinity Diagramm erarbeiten
+# 6. Affinity Diagramm erarbeiten
 
-## 4.1. Affinity Notes
+## 6.1. Affinity Notes
 Die Affinity Notes ergaben sich aus der Interpretation und Analyse der Contextual Inquiries.
 ![Affinity_Notes](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity%20Notes.jpg "Affinity Notes")
 
-## 4.2. Affinity Diagramm V01
+## 6.2. Affinity Diagramm V01
 Auf Basis der Affinity Notes wurde ein Affinity Diagramm erarbeitet. Hier liegt das AD in Version 1 vor und ist zZ noch unvollständig.
 ![Affinity_Diagramm_V01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity%20Diagramm%20Artothek.jpg "Affinity Diagramm V01")
 
