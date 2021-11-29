@@ -43,9 +43,7 @@ Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Te
 
 #### 2.1.2. Erstellung eines Affinity Diagrams
 
-Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Personen (insbesondere Stakeholders) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
-
-“Dies ist Ihre schnellste und beste Methode, um alle Probleme Ihrer Benutzerpopulation anzuzeigen. Das Systemdesign muss einen ganzen Markt oder eine ganze Benutzergruppe ansprechen.”
+Aufgrund der vorgegeben Team Größe von zwei Personen ist es uns nicht möglich ein qualitativ Hochwertiges AD zu erarbeiten. Nach unserem Vorgehensmodell [Rapid Contextual Design - Lightning Fast][1] sind mindestens 4 Personen erforderlich. Hier entsteht das Risiko, dass potentiale unerkannt bleiben. Sollte das Interesse an dem Projekt steigen muss u.a. dieser Schritt integriert werden.
 
 #### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
 
@@ -257,5 +255,5 @@ Auf Basis der Affinity Notes wurde ein Affinity Diagramm erarbeitet. Hier liegt 
  
  
  
- 
+ [1]:https://www.elsevier.com/books/rapid-contextual-design/holtzblatt/978-0-12-354051-5
 
