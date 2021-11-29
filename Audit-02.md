@@ -87,6 +87,8 @@ Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, nie
 
 
 _Internetausfall_
+
+
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
 
 Exit Kriterium: Eine Internetverbindung besteht, das System Cacht die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus 
