@@ -46,13 +46,13 @@ Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Te
 Bei der Arbeit an dem AD wird das Einbeziehen mehrerer Spezialisten (insbesondere Stakeholder) erforderlich. Außerdem müssen, bei einer Erstellung eines AD in kleineren Gruppen, zeitliche Ressourcen eingeplant werden. 
 
 
-_keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
+#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung
 
 Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
  
-_das Ausfallen einer der Teammitglieder_
+#### 2.1.4. das Ausfallen einer der Teammitglieder
 
 Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
 
@@ -77,7 +77,7 @@ Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank
 ### **2.4. Technischen Risiken**
 
 
-_Nutzung einer mobilen Anwendung unterwegs_
+#### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail Kriterium wäre, dass der Nutzer dem System erlaubt die mobile Daten zu nutzen.
@@ -86,7 +86,7 @@ Die Exit und Fail Kriterien sind in diesem Fall überflüssig, da es kein Fail K
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
-_Internetausfall_
+#### 2.4.2. Internetausfall
 
 
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
@@ -100,7 +100,7 @@ Das System informiert den Nutzer (einmalig) welche Funktionalität in diesem Fal
 Das System spielt die Clientseitig gecachten Daten entsprechend der Anfragen aus.
 
 
-_Ein gleichzeitiger Zugriff auf ein Datenbankobjekt_
+#### 2.4.3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
 
@@ -110,7 +110,7 @@ Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen.
 
 Potenzielle Risiken bei der realisierung der Sprachsteuerung:
 
-_Kommunikation mit Sprachsteuerungdienst_
+#### 2.4.4. Kommunikation mit Sprachsteuerungdienst
 
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können.  
 
@@ -120,7 +120,7 @@ Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten
 
 **Fallback Kriterium:** Der Nutzer wird von dem System informiert, dass der Befehl nicht korrekt ausgeführt wurde und bekommt ggf. einen Befehlvorschlag. 
 
-_Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten_
+#### 2.4.5. Begrenzte Anzahl an Speech to Text Anfragen an mobilen Geräten
 
 Betriebssysteme Android und IoS limitieren  die Anzahl der  Sprachanfragen. 
 Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Quelle: https://developer.apple.com/library/archive/qa/qa1951/_index.html#//apple_ref/doc/uid/DTS40017662 )
@@ -132,7 +132,7 @@ Bei IoS Geräten  werden nicht mehr als Tausend Anfragen pro Stunde erlaubt. (Qu
  
 **Fallback Kriterium:** Der Benutzer wird über die Überschreitung der Anfragengrenze und über die gebliebene Wartezeit ,bis eine neue Sprachanfrage gesendet werden kann,  informiert.
 
-_Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation_
+#### 2.4.6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
