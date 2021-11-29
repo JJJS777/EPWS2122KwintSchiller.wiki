@@ -245,8 +245,10 @@ Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die
 
  
  # 2. Architektur des Systems
+![architekturdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Architecture%20Diagram.drawio.png "Architekturdiagramm V01")
 
- ## 2.1. weitere Diagramme
+ # 3. Aktivitätsdiagramm
+![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
 
  
