@@ -240,6 +240,7 @@ Fazit: Anhand von oben genannten Zahlen ist es deutlich erkennbar, dass fast die
 ![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
 # 6. Affinity Diagramm erarbeiten
+Im Affinity Diagramm werden die Probleme und Erkenntnisse über alle Kunden hinweg zusammengefasst.
 
 ## 6.1. Affinity Notes
 Die Affinity Notes ergaben sich aus der Interpretation und Analyse der Contextual Inquiries.
