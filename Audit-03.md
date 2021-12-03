@@ -12,21 +12,36 @@ Deliverables für den 3. Audit (Projektplan)
  
 ## 1.1. Erfordernisse
 
-+ „Der Nutzer muss einfache Bedienungen für eine Kunstausleihe haben, um ein gewünschtes Werk unkompliziert ausleihen zu können“ 		 	 	 		
-+ „Der Nutzer muss die Webseite der Artothek besuchen, um den Online Katalog (* im weiterem System) nutzen zu können“ 					
++ „Der Nutzer muss einfache Bedienungen für eine Kunstausleihe haben, um ein gewünschtes Werk unkompliziert ausleihen zu können“ 	
+	 	 	 		
++ „Der Nutzer muss die Webseite der Artothek besuchen, um den Online Katalog (* im weiterem System) nutzen zu können“ 		
+			
 + „Der Nutzer soll über ein mobiles/stationäres Gerät mit Internetzugang verfügen, um das System  nutzen zu können“ 
-+ „Der Nutzer muss über ein mobiles/stationäres Gerät mit Internetzugang verfügen, um im System eine neue Suche durchführen zu können“		
+
++ „Der Nutzer muss über ein mobiles/stationäres Gerät mit Internetzugang verfügen, um im System eine neue Suche durchführen zu können“	
+	
 + „Der Nutzer muss die Möglichkeit haben ein System zu nutzen, um einen Vorauswahl zur nächsten Ausleihe treffen zu können“ 	
-+ „Der Nutzer muss die Möglichkeit haben ein System auf mehreren Sprachen zu nutzen, um mit dem System Probleme effizient lösen zu können“ 				
+
++ „Der Nutzer muss die Möglichkeit haben ein System auf mehreren Sprachen zu nutzen, um mit dem System Probleme effizient lösen zu können“ 
+				
 + “Der Nutzer muss sich registrieren können, um das System im voller Funktionalität nutzen zu können”	
+
 + “Der Nutzer muss unabhängig von seinen individuellen Fähigkeiten die Möglichkeit haben,mit System zu interagieren, um das Angebot der Artothek in Anspruch nehmen zu können” 
-+ “Der Nutzer muss seine Suchvorgänge im System speichern können, um später auf die Suchhistorie  zugreifen zu können”		 	 	 		
-+ „Der Nutzer muss die Möglichkeit haben ein Werk reservieren zu können, um eine Fahrt/einen Anruf zur Artothek zu ersparen“ 	 	 			
-+ „Der Nutzer muss die Möglichkeit haben eine Auskunft über die Kontaktinformationen der Artothek zu bekommen, um sich mit der Artothek in Verbindung setzen zu können“ 							
+
++ “Der Nutzer muss seine Suchvorgänge im System speichern können, um später auf die Suchhistorie  zugreifen zu können”	
+	 	 	 		
++ „Der Nutzer muss die Möglichkeit haben ein Werk reservieren zu können, um eine Fahrt/einen Anruf zur Artothek zu ersparen“ 	
+ 	 			
++ „Der Nutzer muss die Möglichkeit haben eine Auskunft über die Kontaktinformationen der Artothek zu bekommen, um sich mit der Artothek in Verbindung setzen zu können“ 
+							
 + „Der Nutzer muss über die Verantwortung für die sichere Aufbewahrung des Werkes aufgeklärt werden, um das Werk ordnungsgemäß zurückgeben zu können“ 
-+ „Der Nutzer muss an den Rückgabetermin erinnert werden, um das ausgeliehene Werk rechtzeitig auf die Rückgabe vorbereiten zu können “ 
+
++ „Der Nutzer muss an den Rückgabetermin erinnert werden, um das ausgeliehene Werk rechtzeitig auf die Rückgabe vorbereiten zu können“ 
+
 + „Der Nutzer muss über die Wiederverfügbarkeit des reservierten Werkes informiert werden, um das gewünschte Werk ausleihen zu können“ 
+
 + “Der Nutzer muss über die Werke, die ihm möglichst gefallen würde, informiert werden, um die Auswahl der Werkes angenehmer und leichter gestalten zu können” 
+
 + “Der Nutzer soll ein Werk mit anderen Personen teilen können, um die Möglichkeit haben eine Vorauswahl treffen zu können”
 
 “Der Nutzer soll den Verleih eines Werkes verlängern können, um was???”
