@@ -12,7 +12,7 @@ Deliverables für den 3. Audit (Projektplan)
  
 ## 1.1. Erfordernisse
 
-+ Ein*e Nutzer*in muss einfache Bedienungen für eine Kunstausleihe haben, um ein gewünschtes Werk unkompliziert ausleihen zu können
++ Ein*e Nutzer/in muss einfache Bedienungen für eine Kunstausleihe haben, um ein gewünschtes Werk unkompliziert ausleihen zu können
 
 
 + Ein*e Nutzer*in muss die Webseite der Artothek besuchen, um den Online Katalog (* im weiterem System) nutzen zu können
