@@ -36,7 +36,7 @@ Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Eina
 
 Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden. Dafür hat sich das Team für das Flutter Framework entschieden, das dem Nutzer die Möglichkeit anbietet, die Applikation als eine Webapplikation, native Anwendung für iOS oder Android zu benutzen.  
 
-Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant.  
+Aufgrund mangelnder Erfahrung der Teammitglieder mit dem Flutter Framework und der Programmiersprache Dart könnten unerwartete Fehler entstehen. Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant.  
 
 
 ## Risiken in der Projektdurchführung
