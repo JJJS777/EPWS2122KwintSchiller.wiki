@@ -58,17 +58,16 @@ Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, nie
 
 
 #### 2.4.2. Internetausfall
-Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
+Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich. Um zu vermeiden, dass es zu einem negativen Erlebnis durch die Nutzung des Systems kommt, soll System die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus cashen.
 
 
 #### 2.4.3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
 
-Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
+Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände. Ein solches Risiko kann durch die parallele Transaktionsverarbeitung verhindert werden, die ein gleichzeitiger Zugriff auf ein Datenbankobjekt blockiert.
 
-#### Potenzielle Risiken bei der realisierung der Sprachsteuerung:
+#### 2.5. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
 #### 2.4.4. Kommunikation mit Sprachsteuerungdienst
-Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
-
+Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten "Befehl" an das System abgibt, der von dem Dienst nicht erkannt wird oder das die "Befehle" nicht zu gewünschtem Ergebnis führen. 
 
 
 #### 2.4.6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
@@ -79,17 +78,9 @@ Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine g
 
 Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
 
-#### 2.4.7. Zu den anderen Risiken in dieser Kategorie gehören:
 
-- der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
-- Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
 				
 
-
-
-
-
- 
 
 # 1. Erfordernisse / Anforderungen Sollen wir hier nur sauber definierte E/A schreiben, die Use Case relevant sind? und alle anderen in ein Dokument reinpacken
  
