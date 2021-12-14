@@ -98,7 +98,7 @@ Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine g
 
 Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
 
-# 2.PoCs
+# 2. PoCs
 
 ## 1. GUI Implementierung
 
