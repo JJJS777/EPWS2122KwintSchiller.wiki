@@ -115,11 +115,26 @@ Code ist auf einer bestimmten Zielplattform nicht kompilierbar/ beinhaltet nicht
 ### Alternative Lösungsmöglichkeiten:
 Im Misserfollgsfall wird zu einem React Native (Javascript basiert) Framework ausgewichen, das auch eine plattformübergreifende Entwicklung unterstützt. Unter anderem ist noch eine weitere, allerdings eine Lösungsmöglichkeit vorgesehen : eine responsive GUI auf Webbasis. 
 
-## 2. GUI Implementierung
+## 2. Implementierung der Sprachsteuerung
+### Spezifikation: 
+Die von dem Nutzer gesendete Sprachaufzeichnung wird an Dialogflow gesendet. Die Sprachaufzeichnung wird von dem Dialogflow als Intent erkannt und entsprechend gekennzeichnet (label). Das Ergebnis wird an den Aufrufer gesendet. Die Applikation macht eine entsprechende Backend Anfrage, bekommt das Ergebnis und stellt die Daten graphisch dar. 
+
+### Exit Kriterium: 
+
+Die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst: dem richtigen Intent weitergegeben, was zu der Ausführung einer gewünschten Funktion führt.
+
+### Fail Kriterien: 
+- Erkennt einfache Sätze/Konversationen nicht
+- Korrekte Sprachnachrichten werden vom Dialogflow nicht erkannt und keinem Intent zugeordnet.
+- Zwei gleiche Aufzeichnungen führen nicht zum gleichen Ergebnis.
+- Erkennt Natürliche Sprache des Nutzers nicht (Der Nutzer muss keine “Befehle” für die Kommunikation mit der Applikation lernen).
 
 
 
-# 3. Erfordernisse / Anforderungen (Use Case relevant)
+
+
+
+## 3. Erfordernisse / Anforderungen (Use Case relevant)
  
 ## 1.1. Erfordernisse
 
