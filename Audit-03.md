@@ -8,7 +8,90 @@
 + Begründung der Auswahl der PoCs, dazu, wie gut sie die Projektrisiken abdecken und auch Feedback zu Code, Feedback zu Spezifikation der PoCs
 Deliverables für den 3. Audit (Projektplan)
 
-# 1. Erfordernisse / Anforderungen
+
+
+
+
+## 1. Risiken und PoCs iteration # 2
+
+### **2.1. Risiken in der Projektdurchführung**
+
+#### 2.1.1. Keine Erfahrung mit dem Vorgehen Rapid Contextual Design
+
+Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Contextual Inquiries und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, Paper-Prototypes und Mockup Design und deren Tests. 
+
+Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD geplant. 
+
+#### 2.1.2. Erstellung eines Affinity Diagrams
+
+Aufgrund der vorgegeben Team Größe von zwei Personen ist es uns nicht möglich ein qualitativ Hochwertiges AD zu erarbeiten. Nach unserem Vorgehensmodell [Rapid Contextual Design - Lightning Fast][1] sind mindestens 4 Personen erforderlich. Hier entsteht das Risiko, dass potentiale unerkannt bleiben. Sollte das Interesse an dem Projekt steigen muss u.a. dieser Schritt integriert werden.
+
+#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
+
+Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
+Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
+Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
+ 
+#### 2.1.4. das Ausfallen einer der Teammitglieder
+
+Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
+
+Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
+
+### **2.2. Risiken aus der Domäne**
+
+Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigen Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt, sind sehr wertvoll. Andere Quellen können diesen Informationsgewinn nur hinreichend ersetzen. Ein nicht zu unterschätzendes Risiko ist daher das Scheitert der Kooperation und kommunikation mit der Artothek 
+
+### **2.3. Architekturellen Risiken**
+
+#### 2.3.1. Kommunikation mit Datenbank
+
+Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
+
+### **2.4. Technischen Risiken**
+
+#### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
+
+Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
+Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
+Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
+
+
+#### 2.4.2. Internetausfall
+Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich.   
+
+
+#### 2.4.3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
+
+Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände.
+
+#### Potenzielle Risiken bei der realisierung der Sprachsteuerung:
+#### 2.4.4. Kommunikation mit Sprachsteuerungdienst
+Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten Befehl an das System abgibt, der von dem Dienst nicht erkannt wird. 
+
+
+
+#### 2.4.6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
+
+Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
+
+Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine größere Datenmenge, die an den Web Service übertragen werden müssen als Folge.  Es wird keinen Text, sondern eine Aufzeichnung gesendet, die dann mithilfe des externen Dienstes in textuelle Form weiterverarbeitet wird.  
+
+Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
+
+#### 2.4.7. Zu den anderen Risiken in dieser Kategorie gehören:
+
+- der Nutzer muss über ein Mikrofon verfügen und eine Berechtigung der Mikrofonsnutzung abgeben.
+- Unter anderem erfolgt eine Übertragung der sensiblen Daten (Aufzeichnung der Stimme des Benutzers), worüber der Nutzer informiert werden soll und als vertrauensschädigend auf die Beziehung zwischen System und Benutzer auswirken kann. 
+				
+
+
+
+
+
+ 
+
+# 1. Erfordernisse / Anforderungen Sollen wir hier nur sauber definierte E/A schreiben, die Use Case relevant sind? und alle anderen in ein Dokument reinpacken
  
 ## 1.1. Erfordernisse
 
