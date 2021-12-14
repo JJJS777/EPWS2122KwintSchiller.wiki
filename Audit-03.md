@@ -32,13 +32,11 @@ Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Fu
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
 
-#### 2.1.4. keine Erfahrung mit Implementierung der GUI mit Flutter Framework 
+#### 2.1.4. wenig Erfahrung mit Implementierung der GUI mit Flutter Framework 
 
 Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden. Dafür hat sich das Team für das Flutter Framework entschieden, das dem Nutzer die Möglichkeit anbietet, die Applikation als eine Webapplikation, native Anwendung für iOS oder Android zu benutzen.  
 
-Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant. 
-Im Falle des Misserfolgs wird es zu einem React Native (Javascript basiert) Framework ausgewichen, das auch eine plattformübergreifende Entwicklung unterstützt(auch ressourcenintensiv). Unter anderem ist noch eine weitere, allerdings eine Lösungsmöglichkeit vorgesehen : eine responsive GUI auf Webbasis. 
- 
+Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant.  
 
 
 ## Risiken in der Projektdurchführung
@@ -63,7 +61,13 @@ Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank
 
 #### 2.1.4. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
 
- Dafür muss das System plattformübergreifend und responsive entwickelt werden.
+ Um die Ziele des Projektes zu erreichen(sieh "taktische Ziele in der Zielhierarchie") muss das System plattformübergreifend und responsive entwickelt werden. 
+Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden. Dies soll ermöglichen einer der wichtigsten Ziele des Projektes: 
+
+"Reduzieren des Aufwandes und der Barrieren bei Reservierung und Ausleih eines Werkes der Artothek Köln"
+ zu erreichen.
+Wenn der Flutter Framework nicht auf den mobilen und Web Plattformen(wie in der Dokumentation angekündigt ist) funktioniert, stellt es für die Projektdurchführung ein großes Risiko dar.
+
 
 #### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
 
