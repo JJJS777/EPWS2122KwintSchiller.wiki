@@ -14,7 +14,7 @@ Deliverables für den 3. Audit (Projektplan)
 
 ## 1. Risiken und PoCs iteration # 2
 
-### **2.1. Risiken in der Projektdurchführung**
+### **2.1. Kompetenzorientierte Risiken**
 
 #### 2.1.1. Keine Erfahrung mit dem Vorgehen Rapid Contextual Design
 
@@ -26,11 +26,19 @@ Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Te
 
 Aufgrund der vorgegeben Team Größe von zwei Personen ist es uns nicht möglich ein qualitativ Hochwertiges AD zu erarbeiten. Nach unserem Vorgehensmodell [Rapid Contextual Design - Lightning Fast][1] sind mindestens 4 Personen erforderlich. Hier entsteht das Risiko, dass potentiale unerkannt bleiben. Sollte das Interesse an dem Projekt steigen muss u.a. dieser Schritt integriert werden.
 
-#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung_
+#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung
 
 Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
+
+#### 2.1.4. keine Erfahrung mit Implementierung der GUI mit Flutter Framework
+
+Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden.
+
+
+
+## Risiken in der Projektdurchführung
  
 #### 2.1.4. das Ausfallen einer der Teammitglieder
 
@@ -66,6 +74,7 @@ Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems voraus
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände. Ein solches Risiko kann durch die parallele Transaktionsverarbeitung verhindert werden, die ein gleichzeitiger Zugriff auf ein Datenbankobjekt blockiert.
 
 #### 2.5. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
+
 #### 2.4.4. Kommunikation mit Sprachsteuerungdienst
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten "Befehl" an das System abgibt, der von dem Dienst nicht erkannt wird oder das die "Befehle" nicht zu gewünschtem Ergebnis führen. 
 
@@ -82,7 +91,7 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 				
 
 
-# 1. Erfordernisse / Anforderungen (Use Case relevant sind) und alle anderen in ein Dokument reinpacken
+# 1. Erfordernisse / Anforderungen (Use Case relevant)
  
 ## 1.1. Erfordernisse
 
