@@ -100,8 +100,26 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 
 # 2.PoCs
 
+## 1. GUI Implementierung
 
-# 1. Erfordernisse / Anforderungen (Use Case relevant)
+### Spezifikation: 
+Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden.
+Der Nutzer hat die Möglichkeit die Applikation als eine Webapplikation, native Anwendung für iOS oder Android zu benutzen. Der Softwareentwickler bereitet dafür eine einzige Codebasis, fertiggestellt in der objektorientierten Programmiersprache - Dart.  Die Daten, die für das User Interface notwendig sind, werden mittels eines Web Dienstes zu Verfügung gestellt.
+
+### Exit-Kriterien:
+Code ist auf einer mobilen Plattform und auf einer Web Applikation mit gleichen Funktionsumfang ausführbar.
+
+### Fail-Kriterien: 
+Code ist auf einer bestimmten Zielplattform nicht kompilierbar/ beinhaltet nicht den vollen Funktionsumfang. Somit ist die Wiederverwendbarkeit der Applikation auf anderen Plattformen nicht gegeben und das Ziel des Projektes nicht erreicht. 
+
+### Alternative Lösungsmöglichkeiten:
+Im Misserfollgsfall wird zu einem React Native (Javascript basiert) Framework ausgewichen, das auch eine plattformübergreifende Entwicklung unterstützt. Unter anderem ist noch eine weitere, allerdings eine Lösungsmöglichkeit vorgesehen : eine responsive GUI auf Webbasis. 
+
+## 2. GUI Implementierung
+
+
+
+# 3. Erfordernisse / Anforderungen (Use Case relevant)
  
 ## 1.1. Erfordernisse
 
