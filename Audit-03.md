@@ -82,7 +82,7 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 				
 
 
-# 1. Erfordernisse / Anforderungen Sollen wir hier nur sauber definierte E/A schreiben, die Use Case relevant sind? und alle anderen in ein Dokument reinpacken
+# 1. Erfordernisse / Anforderungen (Use Case relevant sind) und alle anderen in ein Dokument reinpacken
  
 ## 1.1. Erfordernisse
 
