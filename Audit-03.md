@@ -61,12 +61,12 @@ Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank
 
 #### 2.1.4. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
 
- Um die Ziele des Projektes zu erreichen(sieh "taktische Ziele in der Zielhierarchie") muss das System plattformübergreifend und responsive entwickelt werden. 
-Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden. Dies soll ermöglichen einer der wichtigsten Ziele des Projektes: 
+Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden. Dies soll ermöglichen, einer der wichtigsten Ziele des Projektes: 
 
 "Reduzieren des Aufwandes und der Barrieren bei Reservierung und Ausleih eines Werkes der Artothek Köln"
+
  zu erreichen.
-Wenn der Flutter Framework nicht auf den mobilen und Web Plattformen(wie in der Dokumentation angekündigt ist) funktioniert, stellt es für die Projektdurchführung ein großes Risiko dar.
+Wenn die Implementierung mit Flutter Framework nicht dazu führt, dass die Applikation auf den mobilen und Web Plattformen (wie in der Dokumentation angekündigt ist) funktioniert, stellt es für die Projektdurchführung ein großes Risiko dar.
 
 
 #### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
