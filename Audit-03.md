@@ -32,10 +32,13 @@ Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Fu
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
 
-#### 2.1.4. keine Erfahrung mit Implementierung der GUI mit Flutter Framework
+#### 2.1.4. keine Erfahrung mit Implementierung der GUI mit Flutter Framework 
 
-Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden.
+Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden. Dafür hat sich das Team für das Flutter Framework entschieden, das dem Nutzer die Möglichkeit anbietet, die Applikation als eine Webapplikation, native Anwendung für iOS oder Android zu benutzen.  
 
+Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant. 
+Im Falle des Misserfolgs wird es zu einem React Native (Javascript basiert) Framework ausgewichen, das auch eine plattformübergreifende Entwicklung unterstützt(auch ressourcenintensiv). Unter anderem ist noch eine weitere, allerdings eine Lösungsmöglichkeit vorgesehen : eine responsive GUI auf Webbasis. 
+ 
 
 
 ## Risiken in der Projektdurchführung
@@ -54,9 +57,13 @@ Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommu
 
 #### 2.3.1. Kommunikation mit Datenbank
 
-Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist,  besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
+Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist, besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
 ### **2.4. Technischen Risiken**
+
+#### 2.1.4. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
+
+ Dafür muss das System plattformübergreifend und responsive entwickelt werden.
 
 #### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
 
@@ -81,14 +88,13 @@ Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten
 
 #### 2.4.6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
 
-Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die  Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
+Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
 Die Aufzeichnung der Stimme auf einem Rechner (in der Webapplikation) hat eine größere Datenmenge, die an den Web Service übertragen werden müssen als Folge.  Es wird keinen Text, sondern eine Aufzeichnung gesendet, die dann mithilfe des externen Dienstes in textuelle Form weiterverarbeitet wird.  
 
 Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung auf Dienstseite berechnet werden, was zu den höheren Kosten des externen Webdienstes führen kann. 
 
-
-				
+# 2.PoCs
 
 
 # 1. Erfordernisse / Anforderungen (Use Case relevant)
@@ -110,7 +116,6 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 ## 1.2. Anforderungen
 
  +  [A2] Ein/e Nutzer/in muss die Möglichkeit haben, Funktionen des Systems sprachgesteuert zu nutzen
-
 
 +  [A15] Ein/e Nutzer/in muss am System eine Möglichkeit haben, ein Werk näher betrachten zu können
 
