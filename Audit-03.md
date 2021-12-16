@@ -129,7 +129,10 @@ Die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst: dem richtigen
 - Zwei gleiche Aufzeichnungen führen nicht zum gleichen Ergebnis.
 - Erkennt Natürliche Sprache des Nutzers nicht (Der Nutzer muss keine “Befehle” für die Kommunikation mit der Applikation lernen).
 
+### Alternative Lösungsmöglichkeiten:
 
+Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionieren sollte, wird alternativ Microsoft LUIS Language Understandig API betrachtet, um die Ziele des Projektes im vollen Umfang zu erfüllen. Eine letzte und unerwünschte Option ist eine komplette Abschaffung der sprachgesteuerten Funktionen in der Applikation .
+ 
 
 
 
