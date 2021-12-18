@@ -51,15 +51,15 @@ Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorg
 
 Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigen Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt, sind sehr wertvoll. Andere Quellen können diesen Informationsgewinn nur hinreichend ersetzen. Ein nicht zu unterschätzendes Risiko ist daher das Scheitert der Kooperation und kommunikation mit der Artothek 
 
-## **1.3. Architekturellen Risiken**
+## **1.4. Architekturellen Risiken**
 
-### 1.3.1. Kommunikation mit Datenbank
+### 1.4.1. Kommunikation mit Datenbank
 
 Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist, besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
-## **1.4. Technischen Risiken**
+## **1.5. Technischen Risiken**
 
-### 1.4.1. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
+### 1.5.1. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
 
 Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden. Dies soll ermöglichen, einer der wichtigsten Ziele des Projektes: 
 
@@ -69,28 +69,28 @@ Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit de
 Wenn die Implementierung mit Flutter Framework nicht dazu führt, dass die Applikation auf den mobilen und Web Plattformen (wie in der Dokumentation angekündigt ist) funktioniert, stellt es für die Projektdurchführung ein großes Risiko dar.
 
 
-### 1.4.2. Nutzung einer mobilen Anwendung unterwegs
+### 1.5.2. Nutzung einer mobilen Anwendung unterwegs
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
-### 1.4.3. Internetausfall
+### 1.5.3. Internetausfall
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich. Um zu vermeiden, dass es zu einem negativen Erlebnis durch die Nutzung des Systems kommt, soll System die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus cashen.
 
 
-### 1.4.4. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
+### 1.5.4. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände. Ein solches Risiko kann durch die parallele Transaktionsverarbeitung verhindert werden, die ein gleichzeitiger Zugriff auf ein Datenbankobjekt blockiert.
 
-## **1.5. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:**
+## **1.6. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:**
 
-### 1.5.1. Kommunikation mit Sprachsteuerungdienst
+### 1.6.1. Kommunikation mit Sprachsteuerungdienst
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten "Befehl" an das System abgibt, der von dem Dienst nicht erkannt wird oder das die "Befehle" nicht zu gewünschtem Ergebnis führen. 
 
 
-### 1.5.2. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
+### 1.6.2. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
@@ -115,7 +115,8 @@ Code ist auf einer bestimmten Zielplattform nicht kompilierbar/ beinhaltet nicht
 ### Alternative Lösungsmöglichkeiten:
 Im Misserfollgsfall wird zu einem React Native (Javascript basiert) Framework ausgewichen, das auch eine plattformübergreifende Entwicklung unterstützt. Unter anderem ist noch eine weitere, allerdings eine Lösungsmöglichkeit vorgesehen : eine responsive GUI auf Webbasis. 
 
-## 2. Implementierung der Sprachsteuerung
+## 2.2. Implementierung der Sprachsteuerung
+
 ### Spezifikation: 
 Die von dem Nutzer gesendete Sprachaufzeichnung wird an Dialogflow gesendet. Die Sprachaufzeichnung wird von dem Dialogflow als Intent erkannt und entsprechend gekennzeichnet (label). Das Ergebnis wird an den Aufrufer gesendet. Die Applikation macht eine entsprechende Backend Anfrage, bekommt das Ergebnis und stellt die Daten graphisch dar. 
 
@@ -133,13 +134,15 @@ Die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst: dem richtigen
 
 Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionieren sollte, wird alternativ Microsoft LUIS Language Understandig API betrachtet, um die Ziele des Projektes im vollen Umfang zu erfüllen. Eine letzte und unerwünschte Option ist eine komplette Abschaffung der sprachgesteuerten Funktionen in der Applikation .
  
+## 2.3.---
 
+## 2.4. ---
 
 
 
 # Erfordernisse / Anforderungen (Use Case relevant)
  
-## 1.1. Erfordernisse
+## 1. Erfordernisse
 
 +  Ein/e Nutzer/in muss unabhängig von seinen individuellen Fähigkeiten die Möglichkeit haben, mit dem System zu interagieren, um das Angebot der Artothek in Anspruch nehmen zu können
 
@@ -153,7 +156,7 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 
 
 
-## 1.2. Anforderungen
+## 2. Anforderungen
 
  +  [A2] Ein/e Nutzer/in muss die Möglichkeit haben, Funktionen des Systems sprachgesteuert zu nutzen
 
@@ -172,8 +175,14 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 
 # (Iterierte) Modellierungen
 
-## ERM 
+## **1. Affinity Diagram**
 
-## Aktivitätsdiagramm
+## **2. Use Case**
 
-## Architecture Diagram
+## **3. Aktivitätsdiagramm**
+
+## **4. Architecture Diagram**
+
+## **5. ERM**
+
+## **6. Paper Prototyp**
