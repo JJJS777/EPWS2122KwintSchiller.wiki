@@ -12,54 +12,54 @@ Deliverables für den 3. Audit (Projektplan)
 
 
 
-## 1. Risiken und PoCs iteration # 2
+# Risiken und PoCs iteration # 2
+# 1. Risiken
+## **1.1. Kompetenzorientierte Risiken**
 
-### **2.1. Kompetenzorientierte Risiken**
-
-#### 2.1.1. Keine Erfahrung mit dem Vorgehen Rapid Contextual Design
+### 1.1.1. Keine Erfahrung mit dem Vorgehen Rapid Contextual Design
 
 Das gewählte Vorgehensmodell RCD basiert auf dem Vorgehensmodell Contextual Design und hat das Ziel den Benutzer so früh wie möglich in Designprozess zu involvieren und gleichzeitig bestehende gewöhnliche Organisationsmethoden und Abläufe zu behalten. Eine Zentrale Rolle bei der Durchführung dieses Vorgehensmodells spielen Contextual Inquiries und Interpretation der Interview, Erstellung von Affinitätsdiagrammen, Paper-Prototypes und Mockup Design und deren Tests. 
 
 Da das gewählte Vorgehensmodell und die benutzten Methoden zum Teil für die Teammitglieder neu sind, werden zusätzliche Ressourcen für die Auseinandersetzung mit den Techniken des RCD geplant. 
 
-#### 2.1.2. Erstellung eines Affinity Diagrams
+### 1.1.2. Erstellung eines Affinity Diagrams
 
 Aufgrund der vorgegeben Team Größe von zwei Personen ist es uns nicht möglich ein qualitativ Hochwertiges AD zu erarbeiten. Nach unserem Vorgehensmodell [Rapid Contextual Design - Lightning Fast][1] sind mindestens 4 Personen erforderlich. Hier entsteht das Risiko, dass potentiale unerkannt bleiben. Sollte das Interesse an dem Projekt steigen muss u.a. dieser Schritt integriert werden.
 
-#### 2.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung
+### 1.1.3. keine Erfahrung mit Implementierung der interaktiven Systeme für Menschen mit Behinderung
 
 Einer der Fokuspunkten des zukünftigen Systems ist die Implementierung einer Funktion, die den Menschen mit Behinderung einen Zugang zum Angebot zu der Kölner Artothek ermöglicht. 
 Eine solche implementierung erfordert spezielles Wissen/Erfahrung in dem Bereich, was zu dem Zeitpunkt der Projektplanung nicht vorhanden ist. 
 Um die geplante Funktionen umzusetzen, werden die Ressourcen um die tiefere Einarbeitung in die Algorithmen, Techniken und bestehende Bibliotheken vorgesehen. 
 
-#### 2.1.4. wenig Erfahrung mit Implementierung der GUI mit Flutter Framework 
+### 1.1.4. wenig Erfahrung mit Implementierung der GUI mit Flutter Framework 
 
 Da das Ziel des Projektes die Nutzbarkeit und Bedienbarkeit des Arthothek-Ausleihservices zu verbessern, und eine barrierefreie Reservierung und Ausleih eines Werkes der Artothek Köln zu ermöglichen, spielt eine hochqualitative graphische Oberfläche eine sehr große Rolle. Dafür muss das System plattformübergreifend und responsive entwickelt werden. Dafür hat sich das Team für das Flutter Framework entschieden, das dem Nutzer die Möglichkeit anbietet, die Applikation als eine Webapplikation, native Anwendung für iOS oder Android zu benutzen.  
 
 Aufgrund mangelnder Erfahrung der Teammitglieder mit dem Flutter Framework und der Programmiersprache Dart könnten unerwartete Fehler entstehen. Da die Teammitglieder nur wenig Erfahrung mit dem Framework haben, werden für die tiefere Einarbeitung in das Framework zeitliche Ressourcen geplant.  
 
 
-## Risiken in der Projektdurchführung
+## **1.2. Risiken in der Projektdurchführung**
  
-#### 2.1.4. das Ausfallen einer der Teammitglieder
+### 1.2.1. das Ausfallen einer der Teammitglieder
 
 Eine durchgehende Leistung beider Teammitglieder spielt bei einer Teamgröße von zwei Personen eine sehr große Rolle. Falls ein Teammitglied nicht in der Lage ist, für einen bestimmten Zeitraum seine/ihre Aufgabe durchzuführen, besteht ein großes Risiko, dass das ganze Projekt scheitert und das der Projektplan nicht eingehaltet werden kann.
 
 Um dieses Risiko zu minimieren, wird es vorgesehen, einige Methoden aus dem Vorgehensmodell zu entfernen (wie Beispielsweise: die Anzahl an Interviews/Tests zu verringern), um den Aufwand zu reduzieren und trotzdem zu dem Projektende eine gute Leistung zu bringen.  
 
-### **2.2. Risiken aus der Domäne**
+## **1.3. Risiken aus der Domäne**
 
 Eine erfolgreiche Durchführung des Projektes hängt unter anderem von der Kommunikation des Teams mit dem wichtigen Stakeholder - Artothek. Die Information, die das Team aus den Treffen mit der Artothek gewinnt, sind sehr wertvoll. Andere Quellen können diesen Informationsgewinn nur hinreichend ersetzen. Ein nicht zu unterschätzendes Risiko ist daher das Scheitert der Kooperation und kommunikation mit der Artothek 
 
-### **2.3. Architekturellen Risiken**
+## **1.3. Architekturellen Risiken**
 
-#### 2.3.1. Kommunikation mit Datenbank
+### 1.3.1. Kommunikation mit Datenbank
 
 Eine erfolgreiche Nutzung des Systems ist nur dann möglich, wenn eine Datenbank-Instanz erreichbar ist. Wenn dies nicht der Fall ist, besteht die Gefahr, dass es zum kompletten Verzicht der Systemnutzung führt.
 
-### **2.4. Technischen Risiken**
+## **1.4. Technischen Risiken**
 
-#### 2.1.4. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
+### 1.4.1. Plattformübergreifende Implementierung der GUI mit Flutter Framework 
 
 Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden. Dies soll ermöglichen, einer der wichtigsten Ziele des Projektes: 
 
@@ -69,28 +69,28 @@ Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit de
 Wenn die Implementierung mit Flutter Framework nicht dazu führt, dass die Applikation auf den mobilen und Web Plattformen (wie in der Dokumentation angekündigt ist) funktioniert, stellt es für die Projektdurchführung ein großes Risiko dar.
 
 
-#### 2.4.1. Nutzung einer mobilen Anwendung unterwegs
+### 1.4.2. Nutzung einer mobilen Anwendung unterwegs
 
 Wenn der Nutzer dem System erlaubt mobile Daten zu nutzen kann eine Suche und der Werkauswahl einen hohen Datenvolumenverbrauch verursachen, um dies zu vermeiden sollen die Maßnahmen zur Regulierung der Datenvolumen ergriffen werden. 
 Falls es zu dem Fall kommt, dass der Nutzer unterwegs das System mit mobilen Daten benutzt, sollen die Bilder der Werke nicht in einer hohen Auflösung angezeigt werden. 
 Dafür müssen für jedes Werk Bilder mit unterschiedlichen Auflösung(hoch, niedrig) in der DB gespeichert werden und je nach der Verbindungsart des Clients ein passendes Werkbild zur Verfügung stellt.
 
 
-#### 2.4.2. Internetausfall
+### 1.4.3. Internetausfall
 Eine stabile Internetverbindung ist für erfolgreiche Nutzung des Systems vorausgesetzt, dennoch ist ein Ausfall der Internetverbindung, insbesondere unterwegs möglich. Um zu vermeiden, dass es zu einem negativen Erlebnis durch die Nutzung des Systems kommt, soll System die Favoriten, den den Letzten Suchverlauf & und x-Werke ensprechended des K-Nearest Neighbor (KNN) -Algorithmus cashen.
 
 
-#### 2.4.3. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
+### 1.4.4. Ein gleichzeitiger Zugriff auf ein Datenbankobjekt
 
 Mehrere Nutzer versuchen eine Änderung an einem Datenbankobjekt durchzuführen. Dies führt zu Problemen und inkonsistenzen der Datenbestände. Ein solches Risiko kann durch die parallele Transaktionsverarbeitung verhindert werden, die ein gleichzeitiger Zugriff auf ein Datenbankobjekt blockiert.
 
-#### 2.5. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:
+## **1.5. Potenzielle Risiken bei der Realisierung der Sprachsteuerung:**
 
-#### 2.4.4. Kommunikation mit Sprachsteuerungdienst
+### 1.5.1. Kommunikation mit Sprachsteuerungdienst
 Um einen Zugang zu dem System für möglichst breites Publikum zu gewährleisten ist es eine Sprachsteuerung im System vorgesehen. Die Dialogflow API versteht eine natürliche Sprache und ermöglicht eine Speech-to-Text Umwandlung, sodass auch die Nutzer mit Behinderung das System bedienen können. Es ist durchaus möglich, dass der Nutzer einen unbekannten "Befehl" an das System abgibt, der von dem Dienst nicht erkannt wird oder das die "Befehle" nicht zu gewünschtem Ergebnis führen. 
 
 
-#### 2.4.6. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
+### 1.5.2. Komplikationen bei der Nutzung Speech to Text Anfragen in Web Applikation
 
 Mobile Geräte verfügen über eine in das Betriebssystem integrierte Speech to Text Funktion. Damit wird die Stimme des Nutzers auf dem Smartphone ausgewertet und als Text an einen Web Service weitergeleitet, der für die richtige Zuordnung der Sprachbefehle verantwortlich ist. 
 
@@ -100,7 +100,7 @@ Dadurch kann noch einen zusätzlichen Aufwand bei der Speech to Text Umwandlung 
 
 # 2. PoCs
 
-## 1. GUI Implementierung
+## 2.1. GUI Implementierung
 
 ### Spezifikation: 
 Eine plattformübergreifende App-Entwicklung der Benutzeroberfläche kann mit dem Flutter Framework entwickelt werden.
@@ -137,7 +137,7 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 
 
 
-## 3. Erfordernisse / Anforderungen (Use Case relevant)
+# Erfordernisse / Anforderungen (Use Case relevant)
  
 ## 1.1. Erfordernisse
 
@@ -170,4 +170,10 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 +  [A36] Ein/e Nutzer/in muss am System die Möglichkeit erkennen können, die empfohlenen Werke zu favoriten hinzufügen zu können
 
 
+# (Iterierte) Modellierungen
 
+## ERM 
+
+## Aktivitätsdiagramm
+
+## Architecture Diagram
