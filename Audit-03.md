@@ -185,9 +185,12 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 ## **2. Use Case**
 
 ## **3. Aktivitätsdiagramm**
+![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
 
-## **4. Architecture Diagram**
+## **4. Architecture Diagram V2**
+![architekturdiagramm_v02](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Architecture%20Diagram_v2.png "Architekturdiagramm V02")
 
-## **5. ERM**
+## **5. Entity-Relationship-Modell**
+![erm](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-ERM.drawio.png "Entity-Relationship-Modell")
 
 ## **6. Paper Prototyp**
