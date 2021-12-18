@@ -9,6 +9,11 @@
 Deliverables für den 3. Audit (Projektplan)
 
 
+# Inhalt
++ Risiken und PoCs iteration # 2
++ Erfordernisse / Anforderungen (Use Case relevant)
++ (Iterierte) Modellierungen
+
 
 
 
