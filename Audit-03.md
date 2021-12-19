@@ -139,10 +139,59 @@ Die von dem Nutzer gesendete Sprachnachricht wird korrekt erfasst: dem richtigen
 
 Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionieren sollte, wird alternativ Microsoft LUIS Language Understandig API betrachtet, um die Ziele des Projektes im vollen Umfang zu erfüllen. Eine letzte und unerwünschte Option ist eine komplette Abschaffung der sprachgesteuerten Funktionen in der Applikation .
  
-## 2.3.---
+## 2.3. (Bild-)Daten der Artothek
+### Beschreibung
+Um einen möglichst realitätsnahen vertikalen Prototyp bauen zu können, sind wir auf Daten der Artothek angewiesen. Wir möchten uns über eine API die Attribute, Bild und Metadaten der Werke der Artothek in unsere lokale Postgresql Base-Service-Datenbank ziehen, um mit diesen Daten zu arbeiten. Die JSON-Daten werden über GET gezogen, in das Format der Datenbanktabelle Artworks gebracht gespeichert. 
 
-## 2.4. ---
+### Exit
+Die Artothek hat eine Schnittstelle zur Ihrer Datenbank (API) worüber wir uns die Attribute, Bild und Metadaten der Werke ziehen können. Der Server der Artothek ist erreichbar und kann die GET-Anfrage verarbeiten und die gewünschten Daten ausliefern. Ein GET auf die Ressource Kunstwerk muss mindestens die Attribute (title, year, artist, objectName, classification, medium, dimensions, country, primaryImage) des Bildes liefern und eine visuelle repräsentation des Kunstwerkes. Die visuelle Repräsentation des Bildes wird in form einer URL in unserer Datenbank gespeichert. Das Frontend Fetcht sich das Bild wenn es angezeigt werden soll. Der Lokale Datenbank-Server ist in betrieb und kann die gelieferten Daten in die Tabelle Artworks speichern. Die Daten stehen nun zur weiteren verarbeitung lokal bereit. Andere Service Komponenten können sich die Daten mithilfe von SQL Queries aus der Datenbank holen, diese verändern, aktualisieren und erneut speichern.
 
+### Fail
+Die Artothek bzw. Kulturelles Erbe hat keine API zur Verfügung.
+
+### Alternativer Flow
+Die Artothek stellt uns einen Datenbank export zur Verfügung
+
+### Fail
+Der Export hat kein kompatibles Format 
+Es dauert zu lange die Daten in unsere Prototyp-Datenbank einzupflegen
+Es steht keine visuelle Repräsentation des Kunstwerks zur Verfügung
+
+### Fallback
+Wir nutzen als Dummy-Daten die Daten, die von der API des MET Museums  zur verfügung gestellt werden. Über die Schnittstelle können wir uns Kunstwerke mit deren Attributen und einer visuellen repräsentation ziehen. Der Server des MET Museums ist erreichbar und kann die GET-Anfrage verarbeiten und die gewünschten Daten ausliefern. Ein GET auf die Ressource Kunstwerk muss mindestens die Attribute (title, year, artist, objectName, classification, medium, dimensions, country, primaryImage) des Bildes liefern und eine visuelle repräsentation des Kunstwerkes. Die visuelle Repräsentation des Bildes wird in form einer URL in unserer Datenbank gespeichert. Das Frontend Fetcht sich das Bild wenn es angezeigt werden soll. Der Lokale Datenbank-Server ist in betrieb und kann die gelieferten Daten in die Tabelle Artworks speichern. Die Daten stehen nun zur weiteren verarbeitung lokal bereit. Andere Service Komponenten können sich die Daten mithilfe von SQL Queries aus der Datenbank holen, diese verändern, aktualisieren und erneut speichern.
+
+### Fail
+die Werke der MET API haben andere Attribute, wie die Werke unseres Referenzbeispiels
+Es steht nicht zu jedem Bild eine visuelle repräsentation zur Verfügung
+Die API der MET stellt keine oder nur unzureichend Metadaten zu den Kunstwerken zur Verfügung
+Die Anfragen an die MET API liefern 400er oder 500er statuscodes 
+
+
+
+## 2.4. Anwendungslogik
+### Beschreibung:
+dem Nutzer / der Nutzerin soll durch die AL, mit Hilfe eines RE, Bilder präsentiert werden die dem Nutzer / der Nutzerin mit hoher wahrscheinlichkeit gefallen. Der Nutzerin soll es dann möglich sein, diese Bilder auf dem Dashboard zu durchsuchen. Wird ein Werk von interesse gefunden, soll es der Nutzerin möglich sein das Werk zu favorisieren, mit dem Werk zu interagieren, das Werk zu reservieren oder sich eine Benachrichtigung über die Verfügbarkeit des Werkes einzurichten. 
+Spezifikation
+Der RE wird im Microservice “recommendation-service” Implementiert. Dieser MS verfügt über eine eigene Datenbank - “db_recommendation”. In der Datenbank wird die Favoriten-Historie für die einzelnen Benutzer, d.h. das hinzufügen und entfernen von Favoriten und die daraus resultierenden Empfehlungen gespeichert. 
+
+Fügt eine Userin eine neues Bild zu ihren Favoriten hinzu (POST auf Favorites), wird ein Event über eine Message Queue an den Recommendation-Service gesendet. Das Event der MSQ besteht aus UserID, dem Artwork und der Aktion, also Hinzufügen oder entfernen eines Bildes.
+
+Der Algorithmus des RE basiert auf dem [Jaccard-Koeffizient][1]. Der Jaccard-Koeffizient wird zur Berechnung der Ähnlichkeit zwischen Personen anhand ihrer Favoriten-Historie verwendet. Der RS speichert für jeden User die Werke, die Ihm / Ihr gefallen könnten. Das Dashboards, das die empfehlungen visualisieren soll, zieht sich die entsprechenden Daten vom RS (GET auf Recommendations) 
+
+### Exit:
+Eine Userin fügt eine Artwork zu ihren Favoriten hinzu (POST …). Im Base Service wird ein neuer DB Eintrag in der Tabelle Favorites mit der User-ID und der Artwork-ID erstellt. Gleichzeitig wird ein neues Event in die MSQ gelegt. 
+
+Der Recommendation-Service holt sich das Event aus der MSQ und erstellt einen neuen DB Eintrag unter der jeweiligen Benutzer-Historie (User-ID, Aktion, Artwork-ID) und der Recommendation Engine Algorithmus errechnet auf Basis des Events neue Empfehlungen. Das neue Empfohlene Artwork wird für den jeweiligen Benutzer in die DB geschrieben und an das Frontend ausgespielt. 
+
+Es werden passende Werke auf dem Dashboard angezeigt. Die interaktion mit den Werken funktioniert. Es gibt hinreichende viele Nutzer*innen, Artworks und Historien, damit der RE passende Empfehlungen generieren kann.  
+
+### Fail:
+Es gibt nicht genug Benutzer*innen um Empfehlungen zu generieren
+Es gibt nicht genug Artworks um Empfehlungen zu generieren
+Es gibt nicht genug User*innen die bereits Bilder als Favo. gespeichert haben um Empfehlungen zu generieren
+
+### Fallback: 
+Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktionen zur verfügung
 
 
 # Erfordernisse und Anforderungen (Use Case relevant)
@@ -194,3 +243,7 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 ![erm](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-ERM.drawio.png "Entity-Relationship-Modell")
 
 ## **6. Paper Prototyp**
+
+
+
+[1]:https://maori.geek.nz/gers-anatomy-how-to-generate-good-enough-recommendations-2ad21ed58f6f
