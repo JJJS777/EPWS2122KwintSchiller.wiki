@@ -11,7 +11,7 @@ Deliverables für den 3. Audit (Projektplan)
 
 # Inhalt
 + [Risiken und PoCs iteration # 2](#risiken-und-poCs-iteration--2)
-+ [Erfordernisse und Anforderungen](#erfordernisse-und-anforderungen)
++ [Erfordernisse und Anforderungen](#erfordernisse-und-anforderungen-use-case-relevant)
 + [(Iterierte) Modellierungen](#iterierte-modellierungen)
 
 
@@ -145,7 +145,7 @@ Wenn es zu dem Fall kommt, dass die Dialogflow Api nicht einwandfrei funktionier
 
 
 
-# Erfordernisse / Anforderungen (Use Case relevant)
+# Erfordernisse und Anforderungen (Use Case relevant)
  
 ## 1. Erfordernisse
 
