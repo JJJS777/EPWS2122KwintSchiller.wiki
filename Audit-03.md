@@ -249,6 +249,6 @@ Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktio
 ![PP](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Paper_Prototyp(Frontend_skizze_V1_Menü_seitlich).jpg "Paper Prototyp1")
 ## **7. Paper Prototyp Variante 2**
 
-![PP] (https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Paper%20Prototyp(Frontend_V2_Menü_funktionen_unterleiste).jpg "Paper Prototyp2")
+![PP](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Paper%20Prototyp(Frontend_V2_Menü_funktionen_unterleiste).jpg "Paper Prototyp2")
 
 [1]:https://maori.geek.nz/gers-anatomy-how-to-generate-good-enough-recommendations-2ad21ed58f6f
