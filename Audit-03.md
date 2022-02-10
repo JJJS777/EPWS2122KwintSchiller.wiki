@@ -230,6 +230,7 @@ Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktio
 # (Iterierte) Modellierungen
 
 ## **1. Affinity Diagram**
+![Affinity Diagram](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity_Diagramm_Artothek_v02.jpg "Affinity Diagramm")
 
 ## **2. Use Case**
 ![use case](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Use_Case.png "Use Case")
@@ -245,6 +246,6 @@ Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktio
 
 ## **6. Paper Prototyp**
 
-
+![PP](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Paper_Prototyp(Frontend_skizze_V1_Menü_seitlich).jpg "Paper Prototyp1")
 
 [1]:https://maori.geek.nz/gers-anatomy-how-to-generate-good-enough-recommendations-2ad21ed58f6f
