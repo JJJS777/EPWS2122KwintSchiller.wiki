@@ -232,6 +232,7 @@ Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktio
 ## **1. Affinity Diagram**
 
 ## **2. Use Case**
+![use case](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Use_Case.png "Use Case")
 
 ## **3. Aktivitätsdiagramm**
 ![aktivitätsdiagramm_v01](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Untitled%20Diagram-Aktivit%C3%A4tsdiagramm.drawio.png "Aktivitätsdiagramm V01")
