@@ -87,18 +87,22 @@
 
 _Testobjekt:_ funktionsfähiger Prototyp der mobilen Applikation der Artothek		
 
-_Methodik:_  Retrospective Think Aloud		
-_Zweck:_ Effektivität und Effizienz der Aufgabenerledigung prüfen, Benutzbarkeit und Benutzerfreundlichkeit des Systems testen, Probleme bei der Nutzung des Systems entdecken						
+_Methodik:_  Retrospective Think Aloud	
+	
+_Zweck:_ Effektivität und Effizienz der Aufgabenerledigung prüfen, Benutzbarkeit und Benutzerfreundlichkeit des Systems testen, Probleme bei der Nutzung des Systems entdecken	
+					
 _Moderator/ Beobachter:_ Julian Schiller, Liana Kwint, Studenten der TH Köln
+
 _Zeit der Sitzung:_ 30 Minuten für den Test 
 
 **Untersuchungsbedingungen**
 
 Die Studie wird innerhalb eines Tages hybrid (online und live) durchgeführt : 
 die Probanden und der Moderator befinden sich in einem Raum, der Moderator steuert die Testdurchführung über eine Online-Videokonferenz.
- Für die Studie wurden zwei Probanden ausgesucht.(*nähere Information zu den Probanden kommt)
+Für die Studie wurden zwei Probanden ausgesucht.(*nähere Information zu den Probanden kommt)
 					
 **Beschreibung der Testumgebung** 
+
 Die Untersuchung wird in einem separaten Raum durchgeführt. Auf einem Notebook Macbook Pro wird einen Xcode Simulator Simulator installiert, der eine direkte Interaktion mit dem funktionsfähigen Prototyp der mobilen Applikation Artothek ermöglicht. 
 Die Probanden bekommen einen Zugang zu dem Prototyp und eine Aufgabe. Die Aufzeichnung des Bildschirmes läuft parallel zu der Aufzeichnung der Person während des Tests über eine Zoom Session. Bei der Aufzeichnung wird das Verhalten der Probanden mit dem System durch Mausklicks und- Bewegungen, Emotionen und Gesichtsausdrücke und Kommentaren aufgenommen.
 Die Testabläufe werden durch einen sich vor Ort befindenden Usability Spezialisten beobachtet und aus einer Perspektive aufgezeichnet: mittels einer eingebauten in dem Rechner des Probandes Kamera und Mikrofons. 
@@ -130,4 +134,9 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 - Layout (Die bedeutung von Elementen wurde nicht verstanden),
 - Navigation (Probleme bei der Navigation durch die App) 
 
+
+## **Kritische Reflextion**
+## **Prozessassessment**
+
+## **Fazit**
 
