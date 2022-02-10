@@ -134,8 +134,9 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 - Layout (Die bedeutung von Elementen wurde nicht verstanden),
 - Navigation (Probleme bei der Navigation durch die App) 
 
+## **Ergebnisse der Evaluation**
 
-## **Kritische Reflextion**
+
 ## **Prozessassessment**
 
 ## **Fazit**
