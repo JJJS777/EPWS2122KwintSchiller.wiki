@@ -4,7 +4,8 @@
 
 # Inhalt
 
-## Erfordernisse und Anforderungen Iteration 1
+## **Erfordernisse und Anforderungen Iteration 1**
+
 
 + [A1] Das System muss dem/der Nutzer/in die Möglichkeit bieten, eine andere Sprache einstellen zu können
 +  [A2] Das System muss dem/der Nutzer/in die Möglichkeit bieten, Funktionen des Systems sprachgesteuert zu nutzen
@@ -75,7 +76,9 @@
 +  [A37] Das System muss dem/der Nutzer/in die Möglichkeit bieten, ein Kunstwerk mit anderen Personen teilen zu können
 
 
+## **Affinity Diagramm Iteration**
 
+![AD2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity_Diagramm_Artothek_v03.jpg "Affinity Diagramm v2")
 
 
 
