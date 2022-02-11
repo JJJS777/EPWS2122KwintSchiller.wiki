@@ -4,6 +4,8 @@
 
 # Inhalt
 
+
+
 ## **Erfordernisse und Anforderungen Iteration 1**
 
 
@@ -79,6 +81,10 @@
 ## **Affinity Diagramm Iteration**
 
 ![AD2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity_Diagramm_Artothek_v03.jpg "Affinity Diagramm v2")
+
+## **Projektplan Iteration**
+
+![PP2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek_v2.png "Projektplan v2")
 
 ## **Evaluationsplan**
 
