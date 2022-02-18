@@ -86,7 +86,10 @@
 
 ![PP2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek_v2.png "Projektplan v2")
 
-## **Video zum Prototyp**
+## **Funktionaler Prototyp**
+
+![FP](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Zusammenfassung%20Screenshots.png "Funktionaler Prototyp")
+
 
  Unter folgendem Link ist ein kurzes Video zum Prototyp: https://th-koeln.sciebo.de/s/fSkNEGCHSypv99S \
  
