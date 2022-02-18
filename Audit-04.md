@@ -151,7 +151,7 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 ## **Ergebnisse der Evaluation**
 
-
+![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 ## **Prozessassessment**
 
 ## **Fazit**
