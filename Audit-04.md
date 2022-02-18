@@ -148,6 +148,7 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 
 ## **Ergebnisse der Evaluation**
+![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/%20Tabelle%201.%20Information%20zu%20den%20Testpersonen.png "Testpersonen") 
 
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 ## **Prozessassessment**
