@@ -142,12 +142,8 @@ Die Probanden, die zu lange an einer Stelle schweigen, werden von dem Moderator 
 
 Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es folgende Variablen zur Messung der quantitativen Daten ausgewählt: 
 
-- Fehlerquote bei der Aufgabendurchführung (Anzahl fehlerhafter Klicks), 
-- Usability Probleme,
-- Prozessdauer in Sekunden,
-- Terminologie (Begriffe der App wurden nicht verstanden),
-- Layout (Die bedeutung von Elementen wurde nicht verstanden),
-- Navigation (Probleme bei der Navigation durch die App) 
+![image](https://user-images.githubusercontent.com/32879742/154682340-9c397d9e-31ae-43fd-98eb-3d44de86fca3.png)
+
 
 ## **Ergebnisse der Evaluation**
 
