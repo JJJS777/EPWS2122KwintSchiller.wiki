@@ -116,8 +116,12 @@ _Auswertungstechniken:_ Deskriptive Statistik (quantitativ),  Methode der Erört
 
 Die Studie wird innerhalb eines Tages hybrid (online und live) durchgeführt : 
 die Probanden und der Moderator befinden sich in einem Raum, der Moderator steuert die Testdurchführung über eine Online-Videokonferenz.
-Für die Studie wurden zwei Probanden ausgesucht.(*nähere Information zu den Probanden kommt)
-					
+Für die Studie wurden zwei Probanden ausgesucht.
+
+**Information zu Testpersonen**
+
+![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/%20Tabelle%201.%20Information%20zu%20den%20Testpersonen.png "Testpersonen") 
+
 **Beschreibung der Testumgebung** 
 
 Die Untersuchung wird in einem separaten Raum durchgeführt. Auf einem Notebook Macbook Pro wird einen Xcode Simulator Simulator installiert, der eine direkte Interaktion mit dem funktionsfähigen Prototyp der mobilen Applikation Artothek ermöglicht. 
@@ -149,11 +153,6 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 ## **Ergebnisse der Evaluation**
 
-**Information zu Testpersonen**
-
-![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/%20Tabelle%201.%20Information%20zu%20den%20Testpersonen.png "Testpersonen") 
-
-**Ergebnisse**
 
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 ## **Prozessassessment**
