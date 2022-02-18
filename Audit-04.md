@@ -84,7 +84,7 @@
 
 ## **Projektplan Iteration**
 
-![PP2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek_v2.png "Projektplan v2")
+![PP2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek%2010.02.2022.png "Projektplan v2")
 
 ## **Funktionaler Prototyp**
 
