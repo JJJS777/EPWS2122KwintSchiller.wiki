@@ -142,7 +142,7 @@ Die Probanden, die zu lange an einer Stelle schweigen, werden von dem Moderator 
 
 Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es folgende Variablen zur Messung der quantitativen Daten ausgewählt: 
 
-![image](https://user-images.githubusercontent.com/32879742/154682340-9c397d9e-31ae-43fd-98eb-3d44de86fca3.png)
+![image](https://user-images.githubusercontent.com/32879742/154682703-96e4008e-337f-4053-8058-4972ff1b5bb6.png)
 
 
 ## **Ergebnisse der Evaluation**
