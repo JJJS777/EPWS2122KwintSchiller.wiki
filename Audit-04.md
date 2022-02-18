@@ -110,6 +110,8 @@ _Moderator/ Beobachter:_ Julian Schiller, Liana Kwint, Studenten der TH Köln
 
 _Zeit der Sitzung:_ 30 Minuten für den Test 
 
+_Auswertungstechniken:_ Deskriptive Statistik (quantitativ),  Methode der Erörterung (qualitativ) 
+
 **Untersuchungsbedingungen**
 
 Die Studie wird innerhalb eines Tages hybrid (online und live) durchgeführt : 
