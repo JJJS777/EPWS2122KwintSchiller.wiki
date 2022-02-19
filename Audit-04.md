@@ -156,6 +156,39 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 
+**Evaluationsergebnisse**
+
+Insgesamt wurden keine Komplikationen beim Erledigen der Aufgaben festgestellt. Beide Probanden hatten ihre Ziele bei der AUfgabenerledigung mit dem System fehlerfrei, schnell und somit erfolgreich erreicht (sieh Tabelle 1. Taskperformance und Fehlerquote). 
+Die Strukturierung des Layouts und Platzierung der Interaktions-Objekten fanden die Probanden angemessen. Die Interaktions-Objekte wurden im Interface durch geeignete Metaphern dargestellt, welche die mentale Modelle den Probanden gut unterstützten. 
+
+**Gefundene Probleme**
+	
+Die meisten Probleme, die beim Usability-Test entdeckt wurden, sind bei den Probanden nicht bei der Durchführung der RTA verbalisiert worden (sieh Tabelle 2. Anzahl der erkannten Probleme pro Teilnehmer mit der RTA). Im Anschluss der TA Methode wurden den Probanden noch über konkrete Interaktionselemente / Aktionen Fragen gestellt, wobei folgende Probleme identifiziert wurden:
+
+**Layout**
+ 
+Im Bereich Layout hat einer der Probanden das Icon “Teilen” anders interpretiert. Laut DIN EN ISO 9241-110 Norm liegt hier ein Verstoß gegen Selbstbeschreibungsfähigkeit. 
+Bei der Aufgabe “Kunstwerk zu ihrer Favoritenliste hinzufügen” hat einem der Probanden die Möglichkeit gefehlt, aus der Favoritenliste des Nutzers zu dem bereits ausgewählten Kunstwerk zurückzukehren. Gemäß DIN EN ISO 9241-110 Norm wird hier Steuerbarkeit und Erwartungskonformität verletzt: ein “Zurück” Symbol ist nicht vorhanden, der Nutzer kann nicht zum letzten Dialog zurückzukehren. 
+Detaillierte Ansicht eines Kunstwerkes hat neben einem “Reservieren” Button noch ein Mikrofon Icon, welches den Proband irritiert hat. Der Proband konnte nicht nachvollziehen wofür die Sprachsteuerung Funktion in diesem Fenster benutzt werden soll  (DIN ES ISO 9241-110 Verletzung der  Erwartungskonformität). 	
+
+**Terminologie**
+
+Der Begriff “Kunstwerkname eingeben” in der Suchleiste der App Startseite war für einen Proband irreführend. Der Proband wurde deswegen “gezwungen” eine alternative zu der Suchleiste zu finden.   
+Grund: Der Hinweis “Kunstwerkname eingeben” suggeriert dem Nutzer, dass er nur nach Kunstwerk Namen suchen darf, was nicht der Fall ist. Zusätzlich kann es vorkommen, dass Nutzer keine Information bezüglich der Titel des Kunstwerkes verfügen. Wenn es diesbezüglich keine Änderungen vorgenommen werden, könnte es für mehrere Nutzer zu dem kompletten Abbruch bei der ersten Nutzung des Systems führen. 
+
+
+**Zusammenfassung**
+
+Insgesamt waren die Ergebnisse der Evaluation sehr positiv. Keiner der Testpersonen fanden das System unnötig komplex und haben sich bei der Nutzung des Systems sehr sicher gefühlt.
+Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminologie und Navigation entdeckt. 
+
+**Verbesserungspotentiale**
+
+Tooltips hinzufügen, um Selbstbeschreibungsfähigkeit der Systemelementen zu erhöhen,
+die Möglichkeit zu dem vorherigen Dialog zurückzukehren hinzufügen, um die Steuerbarkeit zu gewährleisten, 
+die Begriffe in der Suchleiste so anpassen, dass der Nutzer mit dem Begriff von dem System unterstützt wird. 
+
+
 
 ## **Prozessassessment**
 Dieses Abschnitt stellt eine kritische Bewertung des Projektverlaufs bezüglich der Einhaltung des Projektplanes und der Zielerreichung dar.
