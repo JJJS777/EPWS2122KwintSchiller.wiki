@@ -11,6 +11,7 @@ Deliverables für den 3. Audit (Projektplan)
 
 # Inhalt
 + [Risiken und PoCs iteration # 2](#risiken-und-poCs-iteration--2)
++ [Nutzungskontext](#nutzungskontext)
 + [Erfordernisse und Anforderungen](#erfordernisse-und-anforderungen-use-case-relevant)
 + [(Iterierte) Modellierungen](#iterierte-modellierungen)
 
@@ -192,6 +193,31 @@ Es gibt nicht genug User*innen die bereits Bilder als Favo. gespeichert haben um
 
 ### Fallback: 
 Es wird keine AL implementiert und der Nutzerin stehen nur die basis i/o funktionen zur verfügung
+
+
+# **Nutzungskontext**
+
++ **Benutzer:**
+  + Der vertikaler Prototyp wird mit Fokus auf die Nutzergruppe:
+    + der Nutzer, die bereits mit dem Angebot der Artothek vertraut sind
+    + einen aktiven Account bei der AT haben
+    + und ein mobiles Endgerät nutzen 
+modelliert und Implementiert.
+
++ **Arbeitsaufgaben:** 
+  + s. relevante [Use Cases](#2-use-case)
+  + Werke suchen
+  + Werk zu favoriten speichern
+  + Werke suchen & finden, das gerne ausgeliehen werden möchte
+  + Werk Reservieren
+
++ **Arbeitsmittel:**
+  + Software: native mobile Applikation
+  + Hardware: mobiles Endgerät
+
++ **physische Umgebung:**
+  + unterwegs, mit öffentlichen Verkehrsmitteln
+  + Soziale Umgebung: nicht näher definiert
 
 
 # Erfordernisse und Anforderungen (Use Case relevant)
