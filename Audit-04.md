@@ -184,9 +184,9 @@ Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminolog
 
 **Verbesserungspotentiale**
 
-Tooltips hinzufügen, um Selbstbeschreibungsfähigkeit der Systemelementen zu erhöhen,
-die Möglichkeit zu dem vorherigen Dialog zurückzukehren hinzufügen, um die Steuerbarkeit zu gewährleisten, 
-die Begriffe in der Suchleiste so anpassen, dass der Nutzer mit dem Begriff von dem System unterstützt wird. 
+* Tooltips hinzufügen, um Selbstbeschreibungsfähigkeit der Systemelementen zu erhöhen,
+* die Möglichkeit zu dem vorherigen Dialog zurückzukehren hinzufügen, um die Steuerbarkeit zu gewährleisten, 
+* die Begriffe in der Suchleiste so anpassen, dass der Nutzer mit dem Begriff von dem System unterstützt wird. 
 
 
 
