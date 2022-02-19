@@ -3,12 +3,15 @@
 
 
 # Inhalt
++ [Wissenschaftliches Poster](#wissenschaftliches-poster)
 + [Funktionaler Prototyp](#funktionaler-prototyp)
 + [Evaluation des Prototyp](#evaluation-des-Prototyp)
-+ [Wissenschaftliches Poster](#wissenschaftliches-poster)
-+ [Integrierte Diagramme, Methoden und Modelle](#integrierte-diagramme--Methoden-und-modelle)
++ [Integrierte Diagramme, Methoden und Modelle](#integrierte-diagramme-Methoden-und-modelle)
 + [Prozessassessment und Fazit](#prozessassessment-und-fazit)
 
+
+# **Wissenschaftliches Poster**
+![Wissenschaftliches Poster](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/EP_Plakat_final.jpg "QWissenschaftliches Poster")
 
 # **Funktionaler Prototyp**
 
@@ -109,10 +112,6 @@ Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminolog
 * Tooltips hinzufügen, um Selbstbeschreibungsfähigkeit der Systemelementen zu erhöhen,
 * die Möglichkeit zu dem vorherigen Dialog zurückzukehren hinzufügen, um die Steuerbarkeit zu gewährleisten, 
 * die Begriffe in der Suchleiste so anpassen, dass der Nutzer mit dem Begriff von dem System unterstützt wird. 
-
-# **Wissenschaftliches Poster**
-![Wissenschaftliches Poster](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/EP_Plakat_final.jpg "QWissenschaftliches Poster")
-
 
 
 # **Integrierte Diagramme, Methoden und Modelle**
