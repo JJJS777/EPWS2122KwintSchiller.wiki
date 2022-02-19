@@ -151,12 +151,12 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 ![image](https://user-images.githubusercontent.com/32879742/154682703-96e4008e-337f-4053-8058-4972ff1b5bb6.png)
 
 
-## **Ergebnisse der Evaluation**
+## **Auswertung der quantitativen Daten**
 
 
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 
-**Evaluationsergebnisse**
+## **Evaluationsergebnisse**
 
 Insgesamt wurden keine Komplikationen beim Erledigen der Aufgaben festgestellt. Beide Probanden hatten ihre Ziele bei der AUfgabenerledigung mit dem System fehlerfrei, schnell und somit erfolgreich erreicht (sieh Tabelle 1. Taskperformance und Fehlerquote). 
 Die Strukturierung des Layouts und Platzierung der Interaktions-Objekten fanden die Probanden angemessen. Die Interaktions-Objekte wurden im Interface durch geeignete Metaphern dargestellt, welche die mentale Modelle den Probanden gut unterstützten. 
