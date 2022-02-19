@@ -6,16 +6,14 @@
 
 
 
-## **Funktionaler Prototyp**
+# **Funktionaler Prototyp**
 
 ![FP](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Zusammenfassung%20Screenshots.png "Funktionaler Prototyp")
 
-
  Unter folgendem Link ist ein kurzes Video zum Prototyp: https://th-koeln.sciebo.de/s/fSkNEGCHSypv99S \
- 
 _Passwort:_ 1722
 
-## **Evaluationsplan**
+# **Evaluationsplan**
 
 
 **Evaluationsdesign**
@@ -72,8 +70,6 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 
 ## **Auswertung der quantitativen Daten**
-
-
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
 
 ## **Evaluationsergebnisse**
@@ -108,9 +104,13 @@ Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminolog
 * die Möglichkeit zu dem vorherigen Dialog zurückzukehren hinzufügen, um die Steuerbarkeit zu gewährleisten, 
 * die Begriffe in der Suchleiste so anpassen, dass der Nutzer mit dem Begriff von dem System unterstützt wird. 
 
-## **Erfordernisse und Anforderungen Iteration 3**
+# **Wissenschaftliches Poster**
+![Wissenschaftliches Poster](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/EP_Plakat_final.jpg "QWissenschaftliches Poster")
 
 
+
+
+# **Erfordernisse und Anforderungen Iteration 3**
 + [A1] Das System muss dem/der Nutzer/in die Möglichkeit bieten, eine andere Sprache einstellen zu können
 +  [A2] Das System muss dem/der Nutzer/in die Möglichkeit bieten, Funktionen des Systems sprachgesteuert zu nutzen
 
@@ -180,7 +180,7 @@ Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminolog
 +  [A37] Das System muss dem/der Nutzer/in die Möglichkeit bieten, ein Kunstwerk mit anderen Personen teilen zu können
 
 
-## **Affinity Diagramm Iteration**
+# **Affinity Diagramm Iteration**
 
 ![AD2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Affinity_Diagramm_Artothek_v03.jpg "Affinity Diagramm v2")
 
@@ -188,7 +188,7 @@ Es wurden einige wenige Schwachstellen des Systems im Bereich Layout, Terminolog
 
 ![PP2](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Projektplan_Artothek%2010.02.2022.png "Projektplan v2")
 
-
+# **Prozessassessment und Fazit**
 ## **Prozessassessment**
 Dieses Abschnitt stellt eine kritische Bewertung des Projektverlaufs bezüglich der Einhaltung des Projektplanes und der Zielerreichung dar.
 ### Vorgehensmodelle
