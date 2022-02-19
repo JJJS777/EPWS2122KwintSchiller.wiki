@@ -155,7 +155,43 @@ Außer Aussagen der Probanden, die sogenannte “qualitative Daten”, werden es
 
 
 ![EE](https://github.com/JJJS777/EPWS2122KwintSchiller/blob/main/Artefakte/Evaluation_Ergebnisse.png "Quantitative Daten")
+
+
 ## **Prozessassessment**
+Dieses Abschnitt stellt eine kritische Bewertung des Projektverlaufs bezüglich der Einhaltung des Projektplanes und der Zielerreichung dar.
+### Vorgehensmodelle
+Die Auswahl eines passenden (adäquaten) Vorgehensmodells stellte eine zentrale Aufgabe zu Projektbeginn dar. Dabei galt es das Vorgehensmodell auf Grundlage des vorgegebenen zeitlichen Rahmens und der Teamgröße zu wählen. In Betracht kamen Usability-Engineering nach Rossol und Carroll sowie Rapid Contextual Design von C. Holzblatt. Der Szenario-basierte Ansatz nach Rossol und Carroll passte zur Problemstellung, war allerdings nicht auf die verfügbaren Ressourcen skalierbar. Rapid Contextual Design hingegen lässt sich aufgrund der Modularität flexibel auf die verfügbaren Ressourcen anpassen. Nicht zuletzt aus diesem Grund wurde das Vorgehensmodell Rapid Contextual Design gewählt.
+
+
+### Projektmanagement und Ressourcenplanung
+Die Planung des Projektes und die Aufwandsschätzung der durchzuführenden Aktivitäten stellte sich aufgrund mangelnder Erfahrung als eine Herausforderung dar. 
+Das Team musste abwägen und entscheiden, welche Aktivitäten zu priorisiert sind und welche keinen oder nur geringen Erkenntnisgewinn für das Projekt bieten. Die praktische Umsetzung des Vorgehensmodells gibt dem Team die nötige Erfahrung, um bei zukünftigen Projekten fundiertere Entscheidungen treffen zu können.
+
+### Evaluation                           
+Im Projekt erfolgte die Planung der Evaluation auf Grundlage der vorhandenen Ressourcen. Die geplante Evaluation sah eine Sammlung und Auswertung sowohl qualitativer als auch quantitativer Daten vor. Aus Anfangs genannten Gründen konzentrierte sich das Team auf die Auswertung der quantitativen Daten. 
+Verbesserungspotential zeigte sich bei der Evaluationsplanung in Bezug auf Formulierung und Definition der Aufgaben. Hier hätte eine klarer abgegrenzte Aufgabendefinition zu mehr Vergleichbarkeit bei der Task Performance der einzelnen Aufgaben geführt. Eine kleinteiligere Aufgabendefinition hätte zudem bei der Durchführung mehr Struktur zur Orientierung gegeben. Außerdem wäre es wünschenswert, die Gebrauchstauglichkeit des Systems mit weiteren Nutzern*innen (Stakeholdern) zu testen, um möglichst präzise und valide Ergebnisse zu erzielen. Dank guter Vorbereitung ließen sich bereits bei geringer Anzahl an Probanden in der Evaluation wichtige Probleme bei der Nutzung des Prototyps identifizieren. 
+
+### Contextual Inquiries und Affinity Diagramm
+Die Zusammenfassung und Strukturierung der aus den Contextual Inquiries gewonnenen Information erfolgte durch ein Affinity Diagramm. Die Diagrammerstellung sieht eine Teilnahme mehrerer Spezialisten mit unterschiedlichen Berufserfahrungen vor, wodurch die Betrachtung aus verschiedenen Perspektiven sichergestellt wird. In dem Projektkontext wurde das Diagramm nur durch die zwei Teammitglieder erarbeitet. Dennoch ergab sich ein bemerkenswerter Erkenntnisgewinn bei der Erstellung des Affinity Diagramm.    
+
+### Teamkonstellation und Arbeitsweise 
+Im Laufe des gesamten Projektes kommunizierte das Team auf wöchentlicher Basis und diskutierte dabei über die Arbeitsergebnisse und weitere notwendige Schritte zum Projektfortschritt. 
+Außerdem hatte das Team die Möglichkeit sich bei der Durchführung der Interviews mit den Nutzer*innen und Stakeholdern persönlich zu treffen, was sich sehr positiv auf die Zusammenarbeit des Teams auswirkte. 
+Während der Arbeit am Projekt wurden die Aufgaben anhand der Fähigkeiten und Stärken der beiden Teammitglieder verteilt. Gleichzeitig gewährten die regelmäßigen Reviews der Artefakte, dass beide Teammitglieder in jede Projektstufe involviert waren. 
+
+Durch eine eigenverantwortliche Arbeitsweise und gegenseitige Unterstützung der Teammitglieder wurden in der Zusammenarbeit unnötige Diskussionen vermieden und eine gute Arbeitsorganisation hergestellt. 
 
 ## **Fazit**
+Ziel des Projekts war es, entsprechend der inhaltlichen Ziele der Artothek Köln “die Barrieren im Zugang zu Kunst zu senken”. Barrieren zu senken beginnt bereits im digitalen Raum. Die Möglichkeit, den Service einzig über einen stationären Computer aufrufen zu können oder Unklarheit in der Handhabung der Website - z.B. fehlendes Feedback, keine Unterstützung, wenig unterstützung von Mentalter Modell durch Metaphern - kann schnell zum Ausschluss verschiedener Personengruppen führen. 
+Dank des entworfenen Prototyps gelang es, einige der Barrieren in der Nutzung des Online-Service der Artothek zu reduzieren oder sogar ganz zu beseitigen. 
+
+So wurden Landing Page und Online-Katalog in einem Endpunkt (Benutzungsschnittstelle) zusammengefasst, was für die Nutzer*innen in einem einheitlichen Design und somit zu einem besseren Benutzererlebnis führt.
+Des Weiteren wurden Metaphern (Möglichkeit zur Aktivierung eines Herz-Symbols bei Favorisierung eines Werks) eingeführt, was zusätzlich die Gebrauchstauglichkeit des Systems erhöht.
+Auf Basis der Favorisierungs-Funktion wurde außerdem ein Recommendation Engine eingebunden, der den Einstieg zur Nutzung des Services entschieden erleichtert. Neues zu entdecken nimmt so weniger Zeit in Anspruch.
+Auch der Aufwand bei Reservierung und Ausleihe eines Werkes konnten im entwickelten Prototyp deutlich reduziert werden. Neben der Möglichkeit der Sprachsteuerung wurde auch die Nutzung des Online-Service von verschiedenen Plattformen wie z.B. WebApp, Android, iOS, Windows, Linux, macOS ermöglicht. Dies führt zu einer deutlichen Steigerung der Zugänglichkeit im Vergleich zum Anfangszustand. 
+
+Aufgrund der komplexen Zielsetzung kann dieser Prototyp natürlich nur ein erster Schritt auf dem Weg zur umfangreichen Barrierefreiheit darstellen. So nahm sich das Team im Rahmen des Projektplans zunächst die Umsetzung der muss-Ziele vor. Bei weiterer Forschung und Entwicklung ist es notwendig, auch die soll- und kann- Ziele näher zu betrachten und umzusetzen. 
+Zusätzlich sollten im weiteren Vorgehen eine größere Anzahl an Stakeholder*innen bei der Erfassung des Anfangszustands und der Evaluation des Zielzustandes einbezogen werden.
+Wie die Evaluation des Prototypen verdeutlichte, sind Weiterentwicklungen hinsichtlich Layout, Terminologie und Navigation notwendig. Hier ist besonders die Verwendung des Icons zur Sprachsteuerung auf der Detailansicht eines Werkes zu überarbeiten.
+Nicht alle zu Beginn genannten Barrieren des Online Service wurde im Projekt bearbeitet. So wurde kritisiert, dass kein ausreichendes Feedback bei der Nutzung des Services gegeben wird. Der Einsatz von Icons, die die Zustandsänderung visuell hervorheben (Werk noch nicht geliked = Herz grau, Werk geliked = Herz rot), kann als mögliche Lösung in Betracht gezogen werden. Abschließend sollte bei allen Verbesserungen des Online Service ein Augenmerk auf eine einheitliche Strukturierung, ein kohärentes Design und die Bedienung gängiger mentaler Modelle gelegt werden.
 
